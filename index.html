@@ -1,0 +1,2605 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="https://i.postimg.cc/G2fYK5PD/T-Folio.png">
+  <meta name="description" content="แผนการจัดกิจกรรมแนะแนวออนไลน์ แพลตฟอร์ม HONGSON THE ONE สำหรับครูแนะแนวและนักเรียน">
+  <title>แผนการจัดกิจกรรมแนะแนวออนไลน์ | HONGSON THE ONE</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600;700&family=Sarabun:wght@300;400;500;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- SweetAlert2 -->
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+  <style>
+    body {
+      font-family: 'Sarabun', sans-serif;
+      background-color: #f0f7f7;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6,
+    .font-prompt {
+      font-family: 'Prompt', sans-serif;
+    }
+
+    .skip-link {
+      position: absolute;
+      top: -100px;
+      left: 0;
+      background: #0d9488;
+      color: #ffffff;
+      padding: 8px 16px;
+      z-index: 9999;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 0 0 4px 0;
+      transition: top 0.15s ease;
+    }
+
+    .skip-link:focus {
+      top: 0;
+      outline: 3px solid #115e59;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+
+    /* Print Custom Form Styles */
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+
+      body {
+        background-color: #FFFFFF !important;
+        color: #000000 !important;
+        font-size: 11pt !important;
+        padding: 0 !important;
+      }
+
+      .print-container {
+        border: none !important;
+        box-shadow: none !important;
+        padding: 0 !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+      }
+
+      input,
+      textarea,
+      select {
+        border: none !important;
+        border-bottom: 1px solid #000000 !important;
+        background: transparent !important;
+      }
+
+      .obs-row {
+        page-break-inside: avoid !important;
+      }
+    }
+  </style>
+</head>
+
+<body class="text-gray-800 pb-20">
+
+  <!-- SKIP TO CONTENT -->
+  <a href="#main-content" class="skip-link">ข้ามไปยังเนื้อหาหลัก</a>
+
+  <!-- ==========================================
+       NAVBAR (Teal / Ocean Theme)
+       ========================================== -->
+  <nav class="bg-teal-800 text-white p-4 shadow-md sticky top-0 z-50 no-print" aria-label="แถบนำทางหลัก">
+    <div class="container mx-auto max-w-5xl flex justify-between items-center">
+      <div class="flex items-center gap-3">
+        <img src="https://i.postimg.cc/G2fYK5PD/T-Folio.png" alt="T-Folio Logo" class="h-8 w-auto object-contain" id="nav-logo">
+        <div>
+          <span class="font-bold text-lg font-prompt block leading-tight" id="nav-platform">HONGSON THE ONE</span>
+          <span class="text-xs text-teal-200" id="nav-plan">Digital Guidance Plan</span>
+        </div>
+      </div>
+      <div class="flex items-center gap-2">
+        <span
+          class="text-xs bg-teal-700 px-3 py-1 rounded-full text-teal-100 font-semibold border border-teal-600">วิชาแนะแนว (ม.1)</span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==========================================
+       MAIN CONTAINER
+       ========================================== -->
+  <div
+    class="container mx-auto max-w-5xl p-4 md:p-8 my-6 bg-white shadow-xl rounded-xl border border-teal-100 print-container">
+
+    <!-- HEADER / HERO -->
+    <header class="border-b-4 border-teal-600 pb-6 mb-8" aria-label="ข้อมูลหัวข้อแผนจัดการเรียนรู้">
+      <div class="flex flex-col md:flex-row justify-between items-start gap-6">
+        <div class="flex-1">
+          <div class="flex items-center gap-2 mb-2">
+            <span
+              class="text-xs font-bold bg-teal-100 text-teal-800 px-2.5 py-1 rounded-full uppercase tracking-wide">กิจกรรมพัฒนาผู้เรียน</span>
+            <span
+              class="text-xs font-bold bg-emerald-100 text-emerald-800 px-2.5 py-1 rounded-full uppercase tracking-wide">กิจกรรมแนะแนว</span>
+          </div>
+          <h1 class="text-3xl font-bold text-gray-900 font-prompt" id="plan-title">แผนการจัดกิจกรรมแนะแนวออนไลน์</h1>
+          <p class="text-gray-600 mt-2 text-justify leading-relaxed" id="plan-subtitle">เปิดโลกอาชีพที่ใช่: สะท้อนฝัน สำรวจทักษะสู่อนาคต ม.1</p>
+
+          <!-- GUIDANCE DOMAINS WEIGHTS -->
+          <div class="flex flex-wrap gap-2 mt-4" aria-label="สัดส่วนขอบข่ายงานแนะแนว">
+            <span
+              class="inline-flex items-center gap-1.5 text-xs font-bold bg-emerald-50 text-emerald-800 border border-emerald-200 px-3 py-1 rounded-full">
+              <i class="fa-solid fa-briefcase text-emerald-500"></i> ด้านอาชีพ: ระดับมากที่สุด
+            </span>
+            <span
+              class="inline-flex items-center gap-1.5 text-xs font-bold bg-sky-50 text-sky-800 border border-sky-200 px-3 py-1 rounded-full">
+              <i class="fa-solid fa-graduation-cap text-sky-500"></i> ด้านการศึกษา: ระดับปานกลาง
+            </span>
+            <span
+              class="inline-flex items-center gap-1.5 text-xs font-bold bg-amber-50 text-amber-800 border border-amber-200 px-3 py-1 rounded-full">
+              <i class="fa-solid fa-users text-amber-500"></i> ด้านส่วนตัวและสังคม: ระดับสนับสนุน
+            </span>
+          </div>
+        </div>
+
+        <!-- Teacher & Metadata Card -->
+        <div class="bg-teal-50 p-5 rounded-xl border border-teal-100 min-w-[280px] shadow-sm w-full md:w-auto">
+          <div class="flex items-center gap-3 mb-3 border-b border-teal-200 pb-2">
+            <div class="bg-teal-600 text-white w-8 h-8 rounded-full flex items-center justify-center">
+              <i class="fa-solid fa-user-tie"></i>
+            </div>
+            <div>
+              <p class="text-xs text-teal-700 font-medium">ครูผู้สอน</p>
+              <p class="font-bold text-teal-900" id="meta-teacher">นางสาวรินดา ศิริสวัสดิ์</p>
+            </div>
+          </div>
+          <div class="space-y-2 text-sm text-gray-700">
+            <p class="flex justify-between"><span><i
+                  class="fa-solid fa-school mr-2 text-teal-600"></i>โรงเรียน:</span> <span class="font-bold"
+                id="meta-school">-</span></p>
+            <p class="flex justify-between"><span><i
+                  class="fa-solid fa-layer-group mr-2 text-teal-600"></i>ระดับชั้น:</span> <span class="font-bold"
+                id="meta-grade">-</span></p>
+            <p class="flex justify-between"><span><i
+                  class="fa-solid fa-calendar-days mr-2 text-teal-600"></i>ปีการศึกษา:</span> <span class="font-bold"
+                id="meta-year">-</span></p>
+            <p class="flex justify-between"><span><i
+                  class="fa-solid fa-users mr-2 text-teal-600"></i>จำนวนนักเรียน:</span> <span class="font-bold"
+                id="meta-students">-</span></p>
+            <p class="flex justify-between"><span><i
+                  class="fa-regular fa-clock mr-2 text-teal-600"></i>ระยะเวลา:</span> <span class="font-bold"
+                id="meta-duration">1 คาบ 60 นาที</span></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Action Panel & Links -->
+      <div
+        class="mt-6 p-4 bg-gradient-to-r from-teal-700 to-cyan-800 rounded-xl text-white shadow-lg flex flex-col md:flex-row items-center justify-between gap-4 no-print">
+        <div class="flex items-center gap-3">
+          <div class="bg-white/20 p-2.5 rounded-full backdrop-blur-sm">
+            <i class="fa-solid fa-compass-drafting text-2xl text-yellow-300"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-base font-prompt">เครื่องมือวางแผนและสื่อประกอบหลัก</h3>
+            <p class="text-teal-200 text-xs">กิจกรรมสำรวจโลกอาชีพและออกแบบก้าวแรกสู่เป้าหมาย</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 md:flex md:flex-wrap gap-2.5 w-full md:w-auto justify-end">
+          <button id="btn-open-plan"
+            class="bg-white/10 border border-white/30 text-white px-4 py-2 rounded-lg font-bold hover:bg-white/25 transition text-sm flex items-center justify-center gap-1.5 backdrop-blur-sm">
+            <i class="fa-solid fa-file-invoice"></i> เปิดแผนฉบับจริง
+          </button>
+          <button id="btn-open-discovery"
+            class="bg-white text-teal-800 px-5 py-2 rounded-lg font-bold hover:bg-teal-50 transition text-sm flex items-center justify-center gap-1.5 shadow-md">
+            <i class="fa-solid fa-play"></i> เปิด HONGSON MyFuture
+          </button>
+          <button id="btn-print"
+            class="bg-amber-500 hover:bg-amber-600 text-teal-950 px-4 py-2 rounded-lg font-bold transition text-sm flex items-center justify-center gap-1.5 shadow-md">
+            <i class="fa-solid fa-print"></i> พิมพ์ PDF
+          </button>
+          <button id="btn-presentation"
+            class="bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-2 rounded-lg font-bold transition text-sm flex items-center justify-center gap-1.5 shadow-md">
+            <i class="fa-solid fa-desktop"></i> โหมดนำเสนอ
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ==========================================
+         MAIN CONTENT GRID
+         ========================================== -->
+    <main id="main-content" class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+
+      <!-- LEFT COLUMN: CONCEPT, OBJECTIVES, CHECKLIST -->
+      <div class="lg:col-span-1 space-y-6">
+
+        <!-- Essential Concept -->
+        <div class="bg-teal-50/50 p-5 rounded-xl border-l-4 border-teal-600 shadow-sm">
+          <h3 class="font-bold text-lg text-teal-800 mb-3 font-prompt flex items-center gap-2">
+            <i class="fa-solid fa-lightbulb"></i> สาระสำคัญ (Concept)
+          </h3>
+          <p class="text-sm text-gray-700 leading-relaxed text-justify italic">
+            “การเตรียมความพร้อมด้านอาชีพของนักเรียนชั้น ม.1 เริ่มต้นจากการเปิดมุมมองการเรียนรู้อาชีพที่หลากหลายในโลกยุคใหม่
+            สำรวจทักษะและความถนัดเบื้องต้นของตนเองผ่านกิจกรรมที่ชอบในชีวิตประจำวัน โดยใช้ระบบดิจิทัล HONGSON MyFuture
+            ช่วยสะท้อนจุดเริ่มต้น และสร้างทัศนคติเชิงบวกต่อทุกวิชาชีพว่ามีความสำคัญเท่าเทียมกัน
+            เพื่อสร้างแรงบันดาลใจและเป็นเข็มทิศในการกำหนดเป้าหมายการฝึกฝนทักษะต่อไป”
+          </p>
+          <p class="text-[11px] text-gray-500 mt-3 pt-2 border-t border-teal-200">
+            * ลำดับกิจกรรมในแผนนี้เป็นกรอบการดำเนินกิจกรรมที่ออกแบบให้สอดคล้องกับธรรมชาติของการแนะแนวและระดับพัฒนาการของนักเรียน ม.1
+          </p>
+        </div>
+
+        <!-- Objectives (KPA style) -->
+        <div class="bg-cyan-50/50 p-5 rounded-xl border border-cyan-100 shadow-sm">
+          <h3 class="font-bold text-lg text-teal-900 mb-4 font-prompt flex items-center gap-2">
+            <i class="fa-solid fa-bullseye"></i> จุดประสงค์การเรียนรู้ (KPA)
+          </h3>
+          <ul class="space-y-3.5 text-sm" id="list-objectives">
+            <!-- Populated via Javascript -->
+          </ul>
+        </div>
+
+        <!-- Competencies -->
+        <div class="bg-slate-50 p-5 rounded-xl border border-slate-200 shadow-sm">
+          <h3 class="font-bold text-lg text-slate-800 mb-3 font-prompt flex items-center gap-2">
+            <i class="fa-solid fa-brain text-teal-600"></i> สมรรถนะสำคัญผู้เรียน
+          </h3>
+          <ul class="space-y-2.5 text-xs text-gray-700">
+            <li class="flex items-start gap-2">
+              <i class="fa-solid fa-circle-check text-teal-600 mt-0.5"></i>
+              <span><strong>ความสามารถในการสื่อสาร</strong>: แลกเปลี่ยนความฝันและคุณลักษณะอาชีพร่วมกับเพื่อน</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fa-solid fa-circle-check text-teal-600 mt-0.5"></i>
+              <span><strong>ความสามารถในการคิด</strong>: วิเคราะห์ความถนัดของตนเองเชื่อมโยงกับทักษะวิชาชีพหลัก</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fa-solid fa-circle-check text-teal-600 mt-0.5"></i>
+              <span><strong>ความสามารถในการแก้ปัญหา</strong>: ค้นหาวิธีการเรียนรู้และพัฒนาทักษะอาชีพที่สนใจ</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fa-solid fa-circle-check text-teal-600 mt-0.5"></i>
+              <span><strong>ความสามารถในการใช้ทักษะชีวิต</strong>: ยอมรับและเคารพความหลากหลายของทางเลือกอาชีพของผู้อื่น</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fa-solid fa-circle-check text-teal-600 mt-0.5"></i>
+              <span><strong>ความสามารถในการใช้เทคโนโลยี</strong>: ใช้เครื่องมือดิจิทัลวิเคราะห์ความสนใจเพื่อเป็นสารสนเทศ</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Safety Agreement -->
+        <div class="bg-amber-50 p-5 rounded-xl border border-amber-200 shadow-sm" id="safety-agreement-card">
+          <h3 class="font-bold text-base text-amber-800 mb-3 font-prompt flex items-center gap-2">
+            <i class="fa-solid fa-shield-halved text-amber-600"></i> ข้อตกลงพื้นที่ปลอดภัยในคาบเรียน
+          </h3>
+          <ol class="space-y-2 text-xs text-amber-900 list-decimal pl-4 leading-relaxed">
+            <li>ทุกอาชีพมีความสำคัญและมีคุณค่าเท่าเทียมกัน ไม่มีคำตอบที่ผิด</li>
+            <li>ไม่จำเป็นต้องแชร์เรื่องเป้าหมายหรือความกังวลหากรู้สึกไม่พร้อม</li>
+            <li>ห้ามล้อเลียนความฝัน จินตนาการ หรือเป้าหมายอาชีพของเพื่อนเด็ดขาด</li>
+            <li>ผลจากการทำกิจกรรมไม่ใช่บทสรุปถาวร แต่เป็นจุดเริ่มต้นให้เรียนรู้ต่อไป</li>
+            <li>ข้อมูลเป้าหมายชีวิตเป็นเรื่องส่วนบุคคลที่ต้องให้เกียรติซึ่งกันและกัน</li>
+            <li>หากเกิดความสับสนหรือกังวล สามารถขอคุยแบบส่วนตัวกับครูรินดาได้เสมอ</li>
+          </ol>
+        </div>
+
+        <!-- Teacher Checklist -->
+        <div class="bg-white p-5 rounded-xl border border-gray-200 shadow-sm">
+          <h3 class="font-bold text-lg text-gray-800 mb-3 font-prompt flex items-center gap-2">
+            <i class="fa-solid fa-list-check text-teal-600"></i> การเตรียมความพร้อมของครู
+          </h3>
+          <div class="space-y-2.5" id="checklist-container">
+            <!-- JS Checklist Items -->
+          </div>
+          <div
+            class="mt-4 pt-3 border-t border-gray-100 flex justify-between items-center text-xs text-emerald-600 font-semibold"
+            id="checklist-save-indicator">
+            <!-- Timestamp indicator -->
+          </div>
+        </div>
+
+      </div>
+
+      <!-- RIGHT COLUMN: TIMELINE, APP PANEL, RUBRICS, FORMS -->
+      <div class="lg:col-span-2 space-y-6">
+
+        <!-- Expected Stage Outcomes -->
+        <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm">
+          <h3
+            class="font-bold text-xl text-gray-800 mb-4 font-prompt flex items-center gap-2 border-b border-gray-100 pb-2">
+            <i class="fa-solid fa-circle-info text-teal-600"></i> ผลลัพธ์คาดหวังตามระดับชั้น (Expected Outcomes)
+          </h3>
+          <div id="stage-outcomes-content" class="text-sm text-gray-700 leading-relaxed">
+            <!-- Adapted outcomes JS dynamic -->
+          </div>
+        </div>
+
+        <!-- TimelineAccordion / Classroom Activity -->
+        <div class="bg-white rounded-xl border border-gray-200 shadow-lg overflow-hidden">
+          <div
+            class="bg-gray-50 p-4 border-b border-gray-200 flex flex-col md:flex-row justify-between items-start md:items-center gap-3">
+            <h3 class="font-bold text-xl text-teal-800 font-prompt flex items-center gap-2">
+              <i class="fa-solid fa-route"></i> กระบวนการจัดกิจกรรม (Activity Sequence)
+            </h3>
+
+            <!-- Timing adjustments -->
+            <div class="flex gap-1 bg-gray-200/60 p-1 rounded-lg border border-gray-300 no-print">
+              <button class="px-2.5 py-1 text-xs font-bold rounded text-gray-600 hover:text-gray-900 transition-colors"
+                id="btn-time-50" onclick="setTimelineDuration(50)">50 นาที</button>
+              <button class="px-2.5 py-1 text-xs font-bold rounded text-gray-600 hover:text-gray-900 transition-colors"
+                id="btn-time-60" onclick="setTimelineDuration(60)">60 นาที</button>
+              <button class="px-2.5 py-1 text-xs font-bold rounded text-gray-600 hover:text-gray-900 transition-colors"
+                id="btn-time-100" onclick="setTimelineDuration(100)">100 นาที</button>
+            </div>
+          </div>
+
+          <!-- Timeline progress steps -->
+          <div
+            class="p-4 bg-gray-50/50 border-b border-gray-100 no-print flex justify-between items-center text-xs text-gray-500 font-semibold overflow-x-auto gap-4"
+            id="timeline-steps-visual">
+            <!-- Dynamic step indicator -->
+          </div>
+
+          <div class="pl-7 pr-4 py-6 md:p-6 space-y-6" id="timeline-accordion">
+            <!-- Accordion dynamic list goes here -->
+          </div>
+        </div>
+
+        <!-- HONGSON MyFuture Launch panel -->
+        <div
+          class="bg-gradient-to-br from-teal-950 to-slate-900 rounded-xl p-6 text-white border border-teal-700 shadow-xl"
+          id="hongson-launch-panel">
+          <h3 class="font-prompt font-bold text-xl text-yellow-400 flex items-center gap-2 mb-2">
+            <i class="fa-solid fa-circle-play"></i> สื่อการสอนนวัตกรรมระบบสำรวจเป้าหมาย
+          </h3>
+          <p class="text-sm text-teal-100 leading-relaxed mb-4">
+            ก่อนเริ่มกิจกรรม ให้คุณครูฉายหน้าจอนี้และให้นักเรียนสแกนคิวอาร์โค้ดหรือคลิกเปิดลิงก์ HONGSON MyFuture
+            เพื่อประเมินความสนใจและค้นหากลุ่มทัศนะอาชีพของตนเองรายบุคคล
+          </p>
+
+          <!-- Warning URL alert -->
+          <div
+            class="bg-red-500/20 border border-red-500/40 p-3 rounded-lg text-red-200 text-xs flex items-center gap-2 mb-4"
+            id="warning-missing-link" style="display:none;">
+            <i class="fa-solid fa-triangle-exclamation text-red-400"></i>
+            <span id="warning-missing-link-text">ครูยังไม่ได้กำหนด URL ของ HONGSON MyFuture ในข้อมูลค่าปรับแต่ง
+              PLAN_CONFIG</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="md:col-span-2 space-y-3 text-xs text-teal-200">
+              <p><i class="fa-solid fa-check text-yellow-400 mr-1.5"></i>
+                นักเรียน ม.1 สามารถเข้าเรียนรู้เพื่อจัดกลุ่มอาชีพที่สอดคล้องกับความสนใจเบื้องต้นได้ทันที</p>
+              <p><i class="fa-solid fa-check text-yellow-400 mr-1.5"></i> เมื่อสิ้นสุดการประเมิน ระบบจะแนะนำ 3 กลุ่มอาชีพที่มีแนวโน้มโดดเด่น</p>
+              <p><i class="fa-solid fa-check text-yellow-400 mr-1.5"></i>
+                บันทึกภาพผลประเมินเพื่อเก็บลงแฟ้มสะสมผลงาน (Portfolio) ได้อย่างอิสระ</p>
+            </div>
+
+            <div class="flex flex-col justify-end gap-2.5">
+              <button id="btn-launch-primary" onclick="launchApp()"
+                class="w-full bg-yellow-400 hover:bg-yellow-500 text-teal-950 font-bold py-2.5 px-4 rounded-lg shadow-md transition transform hover:scale-[1.02] active:scale-95 flex items-center justify-center gap-2 text-sm">
+                <i class="fa-solid fa-rocket animate-bounce"></i> เริ่มระบบสำรวจ
+              </button>
+
+              <div class="flex items-center gap-1 bg-white/10 p-1.5 rounded-lg border border-white/20">
+                <input type="text" id="url-copy-text" readonly
+                  class="bg-transparent text-[11px] text-white outline-none flex-1 px-1" value=""
+                  aria-label="ที่อยู่ลิงก์คัดลอก">
+                <button onclick="copyUrl()"
+                  class="bg-white/25 hover:bg-white/30 text-white font-bold px-3 py-1 rounded text-xs transition">คัดลอก</button>
+              </div>
+              <span id="copy-status-indicator" class="text-xs text-center font-bold"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Assessment details & Rubrics -->
+        <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm space-y-5">
+          <h3 class="font-bold text-xl text-gray-800 font-prompt border-b border-gray-100 pb-2">
+            <i class="fa-solid fa-clipboard-check text-teal-600"></i> การวัดและประเมินผล
+          </h3>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs text-gray-700 leading-relaxed">
+            <div>
+              <h4 class="font-bold text-teal-900 text-sm mb-2"><i class="fa-solid fa-list mr-1"></i>
+                เกณฑ์ประเมินด้านอาชีพ ม.1</h4>
+              <ul class="space-y-1.5 list-disc pl-4">
+                <li><strong>เวลาเข้าร่วม</strong>: ร่วมกิจกรรมไม่ต่ำกว่าร้อยละ 80 ของเวลาทั้งหมด</li>
+                <li><strong>กิจกรรมในคาบ</strong>: ทำใบงานสรุปความฝันและทักษะ 3-2-1 และสืบค้นลักษณะงาน</li>
+                <li><strong>ผลงานชิ้นงาน</strong>: ระบุกลุ่มอาชีพที่สนใจ 2 อันดับ และเสนอกิจกรรมฝึกฝนทักษะ 1 อย่าง</li>
+              </ul>
+            </div>
+            <div>
+              <h4 class="font-bold text-teal-900 text-sm mb-2"><i class="fa-solid fa-circle-question mr-1"></i>
+                แผนสนับสนุนซ่อมเสริม (Remediation)</h4>
+              <ul class="space-y-1.5 list-disc pl-4">
+                <li>ให้คำแนะนำพูดคุยเป็นรายกลุ่มย่อยหรือรายบุคคลหลังเลิกเรียน 5-10 นาที</li>
+                <li>มอบหมายใบกิจกรรมโลกอาชีพของฉันให้ไปสำรวจและสัมภาษณ์ผู้ปกครองย้อนหลัง</li>
+                <li>ทำกิจกรรมทบทวนทักษะผ่านสื่อออนไลน์นอกเวลาเรียน</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="overflow-x-auto pt-2">
+            <table class="w-full min-w-[600px] border-collapse text-xs text-gray-600 border border-gray-200" border="1"
+              cellpadding="8" borderColor="#E2E8F0">
+              <thead>
+                <tr class="bg-teal-900 text-white font-prompt">
+                  <th class="p-2 border">ประเด็นประเมิน</th>
+                  <th class="p-2 border">เห็นได้ชัด</th>
+                  <th class="p-2 border">กำลังพัฒนา</th>
+                  <th class="p-2 border">ต้องการสนับสนุนเพิ่มเติม</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="p-2 border font-bold">1. การรู้จักทักษะและกลุ่มอาชีพ</td>
+                  <td class="p-2 border">ระบุกลุ่มอาชีพและลักษณะทักษะที่เกี่ยวข้องได้อย่างสอดคล้องชัดเจน</td>
+                  <td class="p-2 border">ระบุชื่ออาชีพที่ชอบได้ แต่ยังอธิบายลักษณะทักษะที่ต้องใช้ออกมาได้ไม่ชัดเจน</td>
+                  <td class="p-2 border">ยังไม่สามารถอธิบายทักษะที่ตนถนัดเชื่อมโยงกับอาชีพได้ ต้องอาศัยครูช่วยแนะแนวทาง</td>
+                </tr>
+                <tr>
+                  <td class="p-2 border font-bold">2. การยอมรับความหลากหลายของอาชีพ</td>
+                  <td class="p-2 border">แสดงออกถึงเจตคติที่ดีและเคารพในทุกอาชีพอย่างเท่าเทียมกัน ไม่ล้อเลียนความฝันเพื่อน</td>
+                  <td class="p-2 border">มีทัศนคติที่ดีต่ออาชีพ แต่อาจมีคำพูดหรือความคิดตีกรอบคุณค่าบางสาขาอาชีพอยู่บ้าง</td>
+                  <td class="p-2 border">ยังไม่เข้าใจความแตกต่างและเปรียบเทียบหรือวิจารณ์ความฝันทางอาชีพของผู้อื่น</td>
+                </tr>
+                <tr>
+                  <td class="p-2 border font-bold">3. การวางแผนพัฒนาทักษะตนเอง</td>
+                  <td class="p-2 border">เสนอวิธีฝึกฝนทักษะเบื้องต้น 1 ข้อที่สอดคล้องและสามารถลงมือทำได้จริงในระดับ ม.1</td>
+                  <td class="p-2 border">มีเป้าหมายฝึกฝน แต่อาจเป็นแนวทางกว้างๆ หรือยากเกินพัฒนาการจริงของ ม.1 ในปัจจุบัน</td>
+                  <td class="p-2 border">ยังนึกแนวทางการเริ่มต้นพัฒนาตนเองเพื่อเข้าสู่อาชีพที่สนใจไม่ออก</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Differentiation strategy -->
+        <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm">
+          <h3 class="font-bold text-xl text-gray-800 mb-3 font-prompt border-b border-gray-100 pb-2">
+            <i class="fa-solid fa-users-gear text-teal-600"></i> การออกแบบจัดการตามความแตกต่างบุคคล (Differentiation)
+          </h3>
+          <div id="stage-diff-content"
+            class="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs text-gray-700 leading-relaxed">
+            <!-- JS dynamic content based on stage -->
+          </div>
+        </div>
+
+        <!-- ==========================================
+             TEACHER FORMS WORKSPACE
+             ========================================== -->
+        <div class="bg-white rounded-xl border border-gray-200 shadow-lg overflow-hidden" id="workspace-forms">
+
+          <div class="bg-gray-100 p-2 border-b border-gray-200 flex overflow-x-auto whitespace-nowrap gap-2 no-print scrollbar-none" role="tablist">
+            <button
+              class="shrink-0 px-4 py-2 text-sm font-bold rounded-lg text-teal-800 bg-white shadow-sm border border-teal-200 transition-all duration-150 active"
+              id="tab-reflection" role="tab" aria-selected="true" aria-controls="panel-reflection"
+              onclick="switchFormTab('reflection')">
+              <i class="fa-solid fa-file-signature mr-1.5 text-teal-600"></i>บันทึกหลังจัดกิจกรรม
+            </button>
+            <button
+              class="shrink-0 px-4 py-2 text-sm font-bold rounded-lg text-gray-600 hover:bg-white/50 transition-all duration-150"
+              id="tab-supervision" role="tab" aria-selected="false" aria-controls="panel-supervision"
+              onclick="switchFormTab('supervision')">
+              <i class="fa-solid fa-user-check mr-1.5 text-purple-600"></i>แบบนิเทศการสอน
+            </button>
+            <button
+              class="shrink-0 px-4 py-2 text-sm font-bold rounded-lg text-gray-600 hover:bg-white/50 transition-all duration-150"
+              id="tab-google-sheets" role="tab" aria-selected="false" aria-controls="panel-google-sheets"
+              onclick="switchFormTab('google-sheets')">
+              <i class="fa-solid fa-table mr-1.5 text-emerald-600"></i>ตั้งค่า Google Sheets (ออนไลน์)
+            </button>
+          </div>
+
+          <!-- Reflection Form card wrapper -->
+          <div class="p-6 tab-content border-t-4 border-teal-600 active" id="panel-reflection" role="tabpanel"
+            aria-labelledby="tab-reflection">
+            <h3 class="font-bold text-xl text-gray-800 mb-4 font-prompt flex items-center gap-2">
+              <i class="fa-solid fa-clipboard-user text-teal-600"></i> บันทึกหลังการจัดกิจกรรมการเรียนรู้ (Teacher
+              Reflection)
+            </h3>
+
+            <form id="form-post-teaching" onsubmit="event.preventDefault();" class="space-y-4">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div>
+                  <label for="ref-date" class="block text-xs font-bold text-gray-600 mb-1">วันที่จัดกิจกรรม</label>
+                  <input type="date" id="ref-date" name="ref-date"
+                    class="w-full p-2.5 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:outline-none">
+                </div>
+                <div>
+                  <label for="ref-class"
+                    class="block text-xs font-bold text-gray-600 mb-1">ระดับชั้นและห้องเรียน</label>
+                  <input type="text" id="ref-class" name="ref-class" placeholder="เช่น ม.1/1"
+                    class="w-full p-2.5 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:outline-none">
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div>
+                  <label for="ref-total-students"
+                    class="block text-xs font-bold text-gray-600 mb-1">จำนวนนักเรียนทั้งหมด (คน)</label>
+                  <input type="number" id="ref-total-students" name="ref-total-students" min="0"
+                    class="w-full p-2.5 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:outline-none">
+                </div>
+                <div>
+                  <label for="ref-present-students"
+                    class="block text-xs font-bold text-gray-600 mb-1">เข้าร่วมกิจกรรมจริง (คน)</label>
+                  <input type="number" id="ref-present-students" name="ref-present-students" min="0"
+                    class="w-full p-2.5 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:outline-none">
+                </div>
+                <div>
+                  <label for="ref-completed-students"
+                    class="block text-xs font-bold text-gray-600 mb-1">ทำแบบประเมินสำเร็จ (คน)</label>
+                  <input type="number" id="ref-completed-students" name="ref-completed-students" min="0"
+                    class="w-full p-2.5 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:outline-none">
+                </div>
+              </div>
+
+              <div class="space-y-4">
+                <div>
+                  <label for="ref-outcomes" class="block text-xs font-bold text-gray-700 mb-1">1.
+                    ผลลัพธ์ที่เกิดขึ้นกับผู้เรียน</label>
+                  <textarea id="ref-outcomes" name="ref-outcomes"
+                    placeholder="บันทึกข้อดี การสะท้อน ความสนใจในกลุ่มอาชีพที่เด็กบอกเล่า..."
+                    class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:outline-none h-24 resize-none"></textarea>
+                </div>
+                <div>
+                  <label for="ref-strengths" class="block text-xs font-bold text-gray-700 mb-1">2.
+                    สิ่งที่ผู้เรียนทำได้ดีหรือสร้างสรรค์</label>
+                  <textarea id="ref-strengths" name="ref-strengths"
+                    placeholder="เช่น การสะท้อนความคิดอย่างเสรี, การมีส่วนร่วมแลกเปลี่ยนในกลุ่มเพื่อนนึกความสนใจตนเอง..."
+                    class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:outline-none h-24 resize-none"></textarea>
+                </div>
+                <div>
+                  <label for="ref-barriers" class="block text-xs font-bold text-gray-700 mb-1">3.
+                    ปัญหาอุปสรรคทั่วไป</label>
+                  <textarea id="ref-barriers" name="ref-barriers" placeholder="นักเรียน ม.1 บางคนยังสับสนระหว่าง ความชอบเฉพาะหน้า กับ ทักษะวิชาชีพจริง..."
+                    class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:outline-none h-24 resize-none"></textarea>
+                </div>
+                <div>
+                  <label for="ref-devices" class="block text-xs font-bold text-gray-700 mb-1">4. ปัญหาด้านอุปกรณ์
+                    คลื่นสัญญาณคอมพิวเตอร์</label>
+                  <textarea id="ref-devices" name="ref-devices" placeholder="เครือข่ายอินเทอร์เน็ตของโรงเรียนช้าเป็นบางช่วงระหว่างทำควิซ HONGSON MyFuture..."
+                    class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:outline-none h-24 resize-none"></textarea>
+                </div>
+                <div>
+                  <label for="ref-follow-up" class="block text-xs font-bold text-gray-700 mb-1">5.
+                    ประเด็นที่ครูแนะแนวต้องติดตามรายบุคคล</label>
+                  <textarea id="ref-follow-up" name="ref-follow-up"
+                    placeholder="นักเรียนที่ยังนึกเป้าหมายไม่ได้หรือตอบประเมินว่าไม่สนใจอาชีพใดเลย เพื่อเข้าพูดคุยประคับประคองจิตใจต่อ..."
+                    class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:outline-none h-24 resize-none"></textarea>
+                </div>
+                <div>
+                  <label for="ref-remediation" class="block text-xs font-bold text-gray-700 mb-1">6. แนวทางการซ่อมเสริม
+                    ช่วยเหลือผู้ไม่ผ่านกิจกรรม</label>
+                  <textarea id="ref-remediation" name="ref-remediation" placeholder="นัดหมายจัดกิจกรรมทบทวนทักษะอาชีพผ่านกระดาษใบงานสะท้อนโลกอาชีพช่วงเวลาว่าง..."
+                    class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:outline-none h-24 resize-none"></textarea>
+                </div>
+                <div>
+                  <label for="ref-next-actions" class="block text-xs font-bold text-gray-700 mb-1">7.
+                    สิ่งที่ผู้สอนตั้งใจปรับปรุงในการสอนครั้งต่อไป</label>
+                  <textarea id="ref-next-actions" name="ref-next-actions"
+                    placeholder="เพิ่มกลุ่มตัวอย่างอาชีพเสริมยุคใหม่และสตาร์ทอัปท้องถิ่นให้ตรงความสนใจของนักเรียน ม.1 มากยิ่งขึ้น..."
+                    class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:outline-none h-24 resize-none"></textarea>
+                </div>
+                <div>
+                  <label for="ref-suggestions" class="block text-xs font-bold text-gray-700 mb-1">8.
+                    ข้อเสนอแนะอื่นๆ</label>
+                  <textarea id="ref-suggestions" name="ref-suggestions"
+                    placeholder="นำเสนอฝ่ายวิชาการเพื่อบูรณาการวิชาแนะแนวร่วมกับรายวิชาการงานอาชีพและเทคโนโลยีในอนาคต..."
+                    class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:outline-none h-24 resize-none"></textarea>
+                </div>
+              </div>
+
+              <!-- Status bar footer -->
+              <div
+                class="flex flex-col md:flex-row justify-between items-start md:items-center bg-gray-50 p-4 rounded-xl border border-gray-200 gap-4 no-print">
+                <div class="flex items-center gap-2 flex-1 w-full justify-between md:justify-start">
+                  <div class="flex items-center gap-2">
+                    <label for="ref-status" class="text-xs font-bold text-gray-600 whitespace-nowrap">สถานะฟอร์ม:</label>
+                    <select id="ref-status" name="ref-status"
+                      class="p-1.5 border border-gray-300 rounded bg-white text-xs">
+                      <option value="draft">ร่าง (Draft)</option>
+                      <option value="saved">บันทึกแล้ว (Saved)</option>
+                      <option value="ready">พร้อมเสนอผู้บริหาร (Ready)</option>
+                    </select>
+                  </div>
+                  <div class="text-[11px] text-gray-500 font-semibold flex items-center gap-1">
+                    <i class="fa-solid fa-laptop-file text-gray-400"></i>
+                    <span id="ref-local-status">💾 บันทึกร่างในเครื่องอัตโนมัติแล้ว</span>
+                  </div>
+                </div>
+                <div class="flex items-center justify-between md:justify-end gap-3 w-full md:w-auto">
+                  <span id="ref-save-status" class="text-xs font-semibold"></span>
+                  <button type="button" onclick="submitReflectionOnline()"
+                    class="bg-teal-700 hover:bg-teal-800 text-white text-xs font-bold py-2 px-4 rounded-lg shadow-sm transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-cloud-arrow-up"></i> ส่งบันทึกเข้า Google Sheets (ออนไลน์)
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+
+          <!-- Supervision Form card wrapper -->
+          <div class="p-6 tab-content border-t-4 border-purple-500" id="panel-supervision" role="tabpanel"
+            aria-labelledby="tab-supervision">
+            <h3 class="font-bold text-xl text-gray-800 mb-4 font-prompt flex items-center gap-2">
+              <i class="fa-solid fa-user-check text-purple-600"></i> แบบประเมินนิเทศสังเกตการณ์จัดการสอนแนะแนว
+              (Supervision Log)
+            </h3>
+
+            <form id="form-supervision" onsubmit="event.preventDefault();" class="space-y-4">
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div>
+                  <label for="sup-date" class="block text-xs font-bold text-gray-600 mb-1">วันที่นิเทศการสอน</label>
+                  <input type="date" id="sup-date" name="sup-date"
+                    class="w-full p-2.5 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:outline-none">
+                </div>
+                <div>
+                  <label for="sup-teacher" class="block text-xs font-bold text-gray-600 mb-1">ชื่อผู้รับการนิเทศ
+                    (ครูผู้สอน)</label>
+                  <input type="text" id="sup-teacher" name="sup-teacher"
+                    class="w-full p-2.5 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:outline-none">
+                </div>
+                <div>
+                  <label for="sup-observer"
+                    class="block text-xs font-bold text-gray-600 mb-1">ชื่อผู้นิเทศการสอน</label>
+                  <input type="text" id="sup-observer" name="sup-observer"
+                    class="w-full p-2.5 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:outline-none">
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div>
+                  <label for="sup-position" class="block text-xs font-bold text-gray-600 mb-1">ตำแหน่ง</label>
+                  <input type="text" id="sup-position" name="sup-position" placeholder="เช่น ผอ. / รองผู้อำนวยการ / หัวหน้ากลุ่มสาระ"
+                    class="w-full p-2.5 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:outline-none">
+                </div>
+                <div>
+                  <label for="sup-class" class="block text-xs font-bold text-gray-600 mb-1">ระดับชั้นเรียน/ห้อง</label>
+                  <input type="text" id="sup-class" name="sup-class"
+                    class="w-full p-2.5 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:outline-none">
+                </div>
+                <div>
+                  <label for="sup-students" class="block text-xs font-bold text-gray-600 mb-1">จำนวนนักเรียนที่สังเกต
+                    (คน)</label>
+                  <input type="number" id="sup-students" name="sup-students" min="0"
+                    class="w-full p-2.5 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:outline-none">
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div>
+                  <label for="sup-time" class="block text-xs font-bold text-gray-600 mb-1">ช่วงเวลาเริ่ม -
+                    สิ้นสุด</label>
+                  <input type="text" id="sup-time" name="sup-time" placeholder="เช่น 08:30 - 09:30 น."
+                    class="w-full p-2.5 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:outline-none">
+                </div>
+                <div>
+                  <label for="sup-context"
+                    class="block text-xs font-bold text-gray-600 mb-1">สภาพบริบทชั้นเรียนแนะแนว</label>
+                  <input type="text" id="sup-context" name="sup-context" placeholder="เช่น นั่งล้อมวงจัดกลุ่มย่อย 4-5 คน"
+                    class="w-full p-2.5 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:outline-none">
+                </div>
+              </div>
+
+              <fieldset class="border border-purple-200 p-4 rounded-xl space-y-3 bg-purple-50/20">
+                <legend class="text-xs font-bold text-purple-900 px-2">หัวข้อการประเมินการจัดกระบวนการเรียนรู้แนะแนว (12
+                  หัวข้อ)</legend>
+                <div class="obs-list space-y-2" id="obs-list-container">
+                  <!-- Radio observation rows built by JS -->
+                </div>
+              </fieldset>
+
+              <div class="space-y-4">
+                <div>
+                  <label for="sup-strengths"
+                    class="block text-xs font-bold text-gray-700 mb-1">จุดเด่นที่น่าชื่นชม</label>
+                  <textarea id="sup-strengths" name="sup-strengths"
+                    placeholder="เช่น ครูสร้างความเป็นกันเอง บรรยากาศเป็นมิตร เสริมสร้างเจตคติเชิงบวกด้านอาชีพแก่ ม.1 ได้ดีมาก..."
+                    class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:outline-none h-24 resize-none"></textarea>
+                </div>
+                <div>
+                  <label for="sup-develop"
+                    class="block text-xs font-bold text-gray-700 mb-1">ประเด็นที่ควรส่งเสริม/ปรับปรุงเพิ่ม</label>
+                  <textarea id="sup-develop" name="sup-develop"
+                    placeholder="กระตุ้นให้นักเรียนที่เงียบหรือเขินอายได้ทดลองบอกคุณค่าอาชีพที่สนใจในสัดส่วนที่กว้างขึ้น..."
+                    class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:outline-none h-24 resize-none"></textarea>
+                </div>
+                <div>
+                  <label for="sup-suggestions"
+                    class="block text-xs font-bold text-gray-700 mb-1">ข้อคิดเห็นและข้อเสนอแนะของผู้นิเทศ</label>
+                  <textarea id="sup-suggestions" name="sup-suggestions"
+                    placeholder="จัดหาวิดีโอสั้นหรือภาพบรรยากาศการสัมภาษณ์ผู้ประกอบอาชีพในจังหวัดแม่ฮ่องสอนประกอบ..."
+                    class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:outline-none h-24 resize-none"></textarea>
+                </div>
+                <div>
+                  <label for="sup-follow"
+                    class="block text-xs font-bold text-gray-700 mb-1">การติดตามผลครั้งถัดไป</label>
+                  <textarea id="sup-follow" name="sup-follow"
+                    placeholder="ติดตามดูความก้าวหน้าและการเขียนแบบสะสมผลงาน (Portfolio) ด้านความสนใจอาชีพหลังจบคาบ..."
+                    class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:outline-none h-24 resize-none"></textarea>
+                </div>
+                <div>
+                  <label for="sup-sign-name" class="block text-xs font-bold text-gray-700 mb-1">ลงนามผู้นิเทศการสอน
+                    (พิมพ์ชื่อ-นามสกุลรับรอง)</label>
+                  <input type="text" id="sup-sign-name" name="sup-sign-name" placeholder="ชื่อ-นามสกุลผู้นิเทศ"
+                    class="w-full p-2.5 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:outline-none">
+                </div>
+              </div>
+
+              <!-- Status footer -->
+              <div
+                class="flex flex-col md:flex-row justify-between items-start md:items-center bg-gray-50 p-4 rounded-xl border border-gray-200 gap-4 no-print">
+                <div class="flex items-center gap-2 flex-1 w-full justify-between md:justify-start">
+                  <div class="flex items-center gap-2">
+                    <label for="sup-status" class="text-xs font-bold text-gray-600 whitespace-nowrap">สถานะฟอร์ม:</label>
+                    <select id="sup-status" name="sup-status"
+                      class="p-1.5 border border-gray-300 rounded bg-white text-xs">
+                      <option value="draft">ร่าง (Draft)</option>
+                      <option value="saved">บันทึกแล้ว (Saved)</option>
+                      <option value="ready">พร้อมเสนอ (Ready)</option>
+                    </select>
+                  </div>
+                  <div class="text-[11px] text-gray-500 font-semibold flex items-center gap-1">
+                    <i class="fa-solid fa-laptop-file text-gray-400"></i>
+                    <span id="sup-local-status">💾 บันทึกร่างในเครื่องอัตโนมัติแล้ว</span>
+                  </div>
+                </div>
+                <div class="flex items-center justify-between md:justify-end gap-3 w-full md:w-auto">
+                  <span id="sup-save-status" class="text-xs font-semibold"></span>
+                  <button type="button" onclick="submitSupervisionOnline()"
+                    class="bg-purple-600 hover:bg-purple-700 text-white text-xs font-bold py-2 px-4 rounded-lg shadow-sm transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-cloud-arrow-up"></i> ส่งข้อมูลนิเทศเข้า Google Sheets (ออนไลน์)
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+
+          <!-- Google Sheets Configuration panel -->
+          <div class="p-6 tab-content border-t-4 border-teal-600" id="panel-google-sheets" role="tabpanel"
+            aria-labelledby="tab-google-sheets" style="display: none;">
+            <h3 class="font-bold text-xl text-gray-800 mb-2 font-prompt flex items-center gap-2">
+              <i class="fa-solid fa-table text-teal-600"></i> ตั้งค่าเชื่อมต่อ Google Sheets (บันทึกออนไลน์)
+            </h3>
+            <p class="text-sm text-gray-600 mb-6 font-prompt">
+              หากคุณครูต้องการให้ข้อมูลการจัดกิจกรรมบันทึกส่งตรงเข้าไปยัง Google Sheets ของคุณครูโดยอัตโนมัติ สามารถเปิดใช้งานฟังก์ชันนี้ได้ง่ายๆ โดยการทำตามขั้นตอนด้านล่างนี้
+            </p>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 items-start font-prompt">
+              <!-- Left side: Connection settings -->
+              <div class="space-y-4 bg-gray-50 p-5 rounded-xl border border-gray-200">
+                <h4 class="font-bold text-sm text-teal-900 border-b border-teal-100 pb-2 flex items-center gap-2">
+                  <i class="fa-solid fa-link"></i> ฟอร์มเชื่อมต่อระบบออนไลน์
+                </h4>
+                
+                <div>
+                  <label for="input-apps-script-url" class="block text-xs font-bold text-gray-600 mb-1">
+                    Google Apps Script Web App URL
+                  </label>
+                  <input type="url" id="input-apps-script-url" placeholder="https://script.google.com/macros/s/.../exec"
+                    class="w-full p-2.5 border border-gray-300 rounded-lg text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none">
+                </div>
+
+                <div class="flex items-center gap-3 pt-2">
+                  <button type="button" onclick="saveGoogleSheetsConfig()"
+                    class="bg-teal-600 hover:bg-teal-700 text-white text-xs font-bold py-2.5 px-4 rounded-lg shadow-sm transition flex items-center gap-1.5 font-prompt">
+                    <i class="fa-solid fa-floppy-disk"></i> บันทึกและเปิดใช้งานเชื่อมต่อ
+                  </button>
+                  <button type="button" onclick="testGoogleSheetsConnection()" id="btn-test-connection" disabled
+                    class="bg-gray-300 text-gray-500 text-xs font-bold py-2.5 px-4 rounded-lg transition flex items-center gap-1.5 cursor-not-allowed font-prompt">
+                    <i class="fa-solid fa-signal"></i> ทดสอบการเชื่อมต่อ
+                  </button>
+                </div>
+
+                <div id="sheets-connection-status" class="p-3.5 bg-yellow-50 text-yellow-800 border border-yellow-200 rounded-lg text-xs flex items-start gap-2.5">
+                  <i class="fa-solid fa-circle-info text-yellow-600 mt-0.5"></i>
+                  <div>
+                    <p class="font-bold">สถานะระบบ: ทำงานแบบออฟไลน์ (บันทึกร่างลงเครื่องเท่านั้น)</p>
+                    <p class="mt-0.5 opacity-90">กรุณาตั้งค่า URL เว็บแอปเพื่อเปิดใช้งานการบันทึกออนไลน์เข้า Google Sheets</p>
+                  </div>
+                </div>
+
+                <div class="pt-2 border-t border-gray-200 flex justify-between items-center text-xs">
+                  <span class="text-gray-500">หากไม่ได้เปิดบันทึกออนไลน์:</span>
+                  <button type="button" onclick="disableGoogleSheetsConfig()" id="btn-disable-online" style="display: none;"
+                    class="text-red-500 hover:text-red-700 font-bold flex items-center gap-1">
+                    <i class="fa-solid fa-circle-xmark"></i> ปิดใช้งานระบบออนไลน์
+                  </button>
+                </div>
+              </div>
+
+              <!-- Right side: Instructions & Code copy -->
+              <div class="space-y-4">
+                <h4 class="font-bold text-sm text-teal-900 border-b border-teal-100 pb-2 flex items-center gap-2">
+                  <i class="fa-solid fa-graduation-cap"></i> ขั้นตอนการเชื่อมโยงระบบ (คู่มือครู)
+                </h4>
+
+                <ol class="space-y-3.5 text-xs text-gray-700 list-decimal pl-4 leading-relaxed font-prompt">
+                  <li>
+                    <strong>สร้างตารางข้อมูล:</strong> เปิด Google Sheets ของคุณครูขึ้นมา 1 ไฟล์ (หรือสร้างไฟล์ใหม่เปล่าๆ)
+                  </li>
+                  <li>
+                    <strong>เปิดเครื่องมือเขียนโค้ด:</strong> ที่เมนูด้านบนของ Google Sheets คลิกเลือก <span class="bg-gray-150 px-1 py-0.5 rounded font-semibold text-teal-800">"ส่วนขยาย" (Extensions)</span> แล้วกดเลือก <span class="bg-gray-150 px-1 py-0.5 rounded font-semibold text-teal-800">"Apps Script"</span>
+                  </li>
+                  <li>
+                    <strong>วางโค้ดควบคุม:</strong> ลบโค้ดเริ่มต้นในหน้าต่าง Apps Script ออกให้หมด แล้วคัดลอกโค้ดจากกล่องข้อความขวาด้านล่างนี้ ไปวางแทนที่ทั้งหมด
+                  </li>
+                  <li>
+                    <strong>กดใช้งานเว็บแอป:</strong> คลิกปุ่ม <span class="bg-gray-150 px-1.5 py-0.5 rounded font-semibold text-teal-800">"การทำให้ใช้งานได้" (Deploy)</span> ที่มุมขวาบน เลือก <span class="bg-gray-150 px-1.5 py-0.5 rounded font-semibold text-teal-800">"การทำให้ใช้งานได้ใหม่" (New Deployment)</span>
+                    <ul class="list-disc pl-4 mt-1 space-y-1 text-gray-600 font-sans">
+                      <li>คลิกรูปเฟืองข้างคำว่า "เลือกประเภท" แล้วเลือก <strong>"เว็บแอป" (Web App)</strong></li>
+                      <li>ในส่วน "ผู้ที่มีสิทธิ์เข้าถึง" ให้เปลี่ยนเป็น <strong>"ทุกคน" (Anyone)</strong> เท่านั้น</li>
+                      <li>กดปุ่ม <strong>"การทำให้ใช้งานได้" (Deploy)</strong> ด้านล่าง</li>
+                    </ul>
+                  </li>
+                  <li>
+                    <strong>อนุญาตสิทธิ์:</strong> ระบบของ Google จะแสดงหน้าต่างยืนยันสิทธิ์ ให้คลิก <strong>"ตรวจสอบสิทธิ์" (Authorize access)</strong> เลือกบัญชีอีเมล Google ของท่าน -> คลิก <strong>"Advanced" (ขั้นสูง)</strong> -> เลือก <strong>"Go to... (unsafe)" (ไปยังโครงการที่ไม่ได้ระบุชื่อ)</strong> -> แล้วกด <strong>"Allow" (อนุญาต)</strong>
+                  </li>
+                  <li>
+                    <strong>นำลิงก์มาวาง:</strong> คัดลอกข้อความในช่อง <strong>"URL ของเว็บแอป" (Web App URL)</strong> ที่ขึ้นต้นด้วย <em>https://script.google.com/...</em> นำมาวางลงในช่องกรอกข้อมูลด้านซ้ายมือของหน้านี้ แล้วกดบันทึก
+                  </li>
+                </ol>
+
+                <div class="space-y-1.5 pt-2 border-t border-gray-100">
+                  <div class="flex justify-between items-center text-xs">
+                    <span class="font-bold text-gray-700">📋 โค้ด Apps Script สำหรับคัดลอก:</span>
+                    <button type="button" onclick="copyAppsScriptCode()"
+                      class="bg-teal-50 hover:bg-teal-100 text-teal-750 border border-teal-200 font-bold px-2.5 py-1 rounded flex items-center gap-1 transition font-prompt">
+                      <i class="fa-solid fa-copy"></i> คัดลอกโค้ด
+                    </button>
+                  </div>
+                  <textarea id="apps-script-code-block" readonly rows="8"
+                    class="w-full p-2.5 bg-slate-900 text-slate-100 font-mono text-[10px] rounded-lg border border-slate-700 focus:outline-none resize-none leading-relaxed"></textarea>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </main>
+
+    <!-- EXPLANATORY & LIMITATIONS -->
+    <section
+      class="mt-8 bg-slate-50 p-6 rounded-xl border border-gray-200 text-xs text-gray-500 space-y-2 leading-relaxed"
+      aria-labelledby="heading-limitations">
+      <h4 id="heading-limitations" class="font-bold text-slate-700 text-sm"><i
+          class="fa-solid fa-triangle-exclamation mr-1.5"></i> การระมัดระวังและการคุ้มครองข้อมูลสิทธิผู้เรียน</h4>
+      <p>1. ผลการสำรวจกลุ่มอาชีพและผลสะท้อนข้อวิเคราะห์ในระบบ HONGSON MyFuture
+        เป็นเพียงสื่อข้อมูลชวนคิดเพื่อเสริมสร้างจินตนาการทางอาชีพเท่านั้น
+        ไม่ใช่นวัตกรรมประเมินเชิงจิตวิทยาการศึกษาเชิงวินิจฉัยเพื่อตัดสินอนาคตเด็ก</p>
+      <p>2.
+        ครูรินดา ศิริสวัสดิ์ หลีกเลี่ยงการเปิดเผยหรือเก็บบันทึกข้อมูลส่วนตัว/ชื่อนักเรียนร่วมกับผลคะแนนความถนัดของเด็กผ่านหน้าต่าง
+        Digital Plan เพื่อให้สอดรับกับนโยบายการคุ้มครองสิทธิเด็กนักเรียนและกฎหมายคุ้มครองข้อมูลส่วนบุคคล PDPA</p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="mt-12 pt-6 border-t border-gray-200 text-center text-xs text-gray-400 no-print" role="contentinfo">
+      <p class="font-bold text-gray-500" id="footer-platform">แพลตฟอร์มการแนะแนวออนไลน์ HONGSON THE ONE</p>
+      <p class="mt-1" id="footer-version">เวอร์ชัน 1.0.0 | อัปเดตล่าสุด: 25 มิถุนายน 2569</p>
+
+      <div class="mt-4 flex justify-center">
+        <button onclick="confirmClearLocalData()"
+          class="text-[11px] text-gray-400 hover:text-red-500 border border-gray-200 hover:border-red-200 px-3 py-1.5 rounded transition">
+          <i class="fa-solid fa-trash-can mr-1"></i> ล้างประวัติฟอร์มบันทึกในบราวเซอร์นี้
+        </button>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- ==========================================
+       STUDENT PRESENTATION MODE OVERLAY
+       ========================================== -->
+  <div id="presentation-overlay"
+    class="fixed inset-0 bg-slate-950 text-white z-[99999] overflow-y-auto p-6 md:p-12 flex flex-col hidden"
+    role="dialog" aria-modal="true" aria-labelledby="pres-header-title">
+
+    <!-- Top header navigation -->
+    <header
+      class="flex flex-col md:flex-row justify-between items-start md:items-center border-b border-slate-800 pb-4 mb-6 shrink-0 gap-4">
+      <div>
+        <h2 id="pres-header-title" class="text-2xl font-bold text-yellow-400 font-prompt flex items-center gap-2">
+          <img src="https://i.postimg.cc/G2fYK5PD/T-Folio.png" alt="T-Folio Logo" class="h-6 w-auto object-contain inline-block align-middle mr-1" id="pres-logo"> กระบวนการเรียนรู้กิจกรรมแนะแนว
+        </h2>
+        <p id="pres-header-subtitle" class="text-xs text-slate-400 mt-1">มาร่วมเปิดโลกอาชีพที่ชอบและทักษะที่ใช่กันเถอะ</p>
+      </div>
+
+      <div class="grid grid-cols-3 md:flex gap-2 w-full md:w-auto justify-end">
+        <button id="btn-pres-prev" onclick="changePresSlide(-1)"
+          class="bg-slate-800 hover:bg-slate-700 text-white px-3 py-2 rounded-lg text-sm font-bold transition flex items-center justify-center gap-1">
+          <i class="fa-solid fa-angle-left"></i> ก่อนหน้า
+        </button>
+        <button id="btn-pres-next" onclick="changePresSlide(1)"
+          class="bg-yellow-400 hover:bg-yellow-500 text-slate-900 px-3 py-2 rounded-lg text-sm font-bold transition flex items-center justify-center gap-1">
+          ถัดไป <i class="fa-solid fa-angle-right"></i>
+        </button>
+        <button onclick="togglePresentationMode(false)"
+          class="bg-red-600/20 border border-red-600 text-red-200 hover:bg-red-600 hover:text-white px-4 py-2 rounded-lg text-sm font-bold transition flex items-center justify-center gap-1">
+          <i class="fa-solid fa-xmark"></i> ปิด (ESC)
+        </button>
+      </div>
+    </header>
+
+    <!-- Main slide container and timer panel -->
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 flex-1 items-stretch">
+
+      <!-- Current Active Slide Content -->
+      <div
+        class="lg:col-span-2 bg-slate-900 border border-slate-800 rounded-2xl p-6 md:p-8 flex flex-col justify-between shadow-2xl">
+        <div class="flex justify-between items-center border-b border-slate-800 pb-3 mb-6">
+          <span class="text-xl font-bold text-yellow-400 font-prompt" id="pres-slide-title-text">-</span>
+          <span class="bg-teal-600 text-white px-3 py-1 rounded-full text-xs font-bold font-mono"
+            id="pres-slide-time-badge">-</span>
+        </div>
+        <div class="text-base md:text-lg leading-relaxed text-slate-100 flex-1 space-y-4" id="pres-slide-body-content">
+          <!-- Slide instruction HTML goes here -->
+        </div>
+      </div>
+
+      <!-- Side panel: Safety rules & countdown timer -->
+      <div class="flex flex-col gap-6">
+
+        <!-- Safety rule banner -->
+        <div class="bg-teal-950/40 border border-teal-900 rounded-2xl p-6">
+          <h3 class="font-prompt text-lg font-bold text-teal-400 flex items-center gap-2 mb-3">
+            <i class="fa-solid fa-user-shield"></i> ข้อตกลงพื้นที่ปลอดภัย
+          </h3>
+          <ul class="space-y-2 text-xs text-teal-200 list-decimal pl-4 leading-relaxed font-medium">
+            <li>ทุกอาชีพมีความสำคัญและมีคุณค่าเท่ากัน</li>
+            <li>ไม่จำเป็นต้องเปิดเผยเป้าหมายหากยังไม่พร้อม</li>
+            <li>ห้ามเปรียบเทียบหรือล้อเลียนความชอบของกันและกัน</li>
+            <li>ผลการสำรวจเพื่อเป็นเครื่องมือนำทางศึกษาต่อ</li>
+          </ul>
+        </div>
+
+        <!-- Timer widget -->
+        <div
+          class="bg-slate-900 border border-slate-800 rounded-2xl p-6 text-center shadow-lg flex-1 flex flex-col justify-center">
+          <h3 class="text-slate-400 text-xs font-bold tracking-wider uppercase mb-2">ตัวจับเวลาการทำกิจกรรม</h3>
+          <div class="font-mono text-5xl text-yellow-400 font-bold tracking-widest my-3" id="pres-timer-time">00:00
+          </div>
+
+          <div class="flex flex-wrap justify-center gap-2 mt-4">
+            <button id="btn-timer-play" onclick="toggleTimer()"
+              class="bg-teal-600 hover:bg-teal-700 text-white font-bold py-2 px-4 rounded-lg text-xs transition">เริ่มเวลา</button>
+            <button onclick="resetTimer()"
+              class="bg-slate-800 hover:bg-slate-700 text-white py-2 px-3 rounded-lg text-xs transition">รีเซ็ต</button>
+            <button onclick="addTimerSeconds(60)"
+              class="bg-slate-800 hover:bg-slate-700 text-white py-2 px-3 rounded-lg text-xs transition">+1
+              นาที</button>
+            <button onclick="skipTimerPhase()"
+              class="bg-slate-800 hover:bg-slate-700 text-white py-2 px-3 rounded-lg text-xs transition">ข้าม</button>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- ==========================================
+       JAVASCRIPT COGNITIVE ENGINE
+       ========================================== -->
+  <script>
+    "use strict";
+
+    /* ==========================================
+       TEACHER-EDITABLE CONFIGURATION
+       ========================================== */
+    const PLAN_CONFIG = {
+      platformName: "HONGSON THE ONE",
+      planName: "Digital Guidance Plan",
+      lessonTitle: "เปิดโลกอาชีพที่ใช่: สะท้อนฝัน สำรวจทักษะสู่อนาคต ม.1",
+      lessonSubtitle: "ทบทวนกิจกรรมที่ชอบ สำรวจโลกกลุ่มอาชีพในปัจจุบัน และก้าวแรกแห่งการฝึกฝนตนเองทางอาชีพ",
+
+      schoolName: "ห้องสอนศึกษา ในพระอุปถัมภ์ฯ",
+      teacherName: "นางสาวรินดา ศิริสวัสดิ์",
+      teacherPosition: "ครูแนะแนวปฏิบัติการ",
+      guidanceCenterName: "ศูนย์แนะแนวจังหวัดแม่ฮ่องสอน",
+
+      educationStage: "lower", // ตัวเลือก: "lower" (ม.ต้น) หรือ "upper" (ม.ปลาย)
+      gradeLevel: "มัธยมศึกษาปีที่ 1",
+      semester: "1",
+      academicYear: "2569",
+      classGroup: "1/1",
+      studentCount: "30",
+      durationMinutes: 60, // ระยะเวลาหลักในคาบเรียน (50, 60, 100)
+      roomName: "ห้องกิจกรรมแนะแนว 1",
+      lessonDate: "2026-06-25",
+
+      officialPlanUrl: "https://drive.google.com/drive/folders/1CS1Z4ypsv_17Hwhdq_-4xkckYN0Yd9W_?usp=sharing",
+      studentSelfDiscoveryUrl: "https://coolnut-academy.github.io/Student-Self-Discovery-ForMeeting2069/", // ลิงก์ไปยัง student_self_discovery.html
+      worksheetUrl: "https://example.com/worksheet-3-2-1",
+      additionalResourceUrl: "https://example.com/guidance-center",
+
+      appName: "HONGSON MyFuture",
+      appDescription: "ค้นพบโลกอาชีพ ค้นหาทักษะอนาคต",
+
+      appsScriptEndpoint: "", // กำหนด endpoint สำหรับบันทึกฟอร์มออนไลน์
+      enableOnlineSubmission: false, // เปิดใช้งานเมื่อตั้งค่า endpoint
+
+      documentVersion: "1.0.0",
+      lastUpdated: "25 มิถุนายน 2569",
+
+      theme: {
+        primary: "#115e59",
+        secondary: "#0d9488",
+        accent: "#D8A93B",
+        surface: "#f0f7f7"
+      }
+    };
+
+    /* ==========================================
+       GLOBAL STATE ENGINE
+       ========================================== */
+    const STATE = {
+      activeTimelineDuration: 60,
+      activePhase: 0,
+      presentationActive: false,
+      presActiveSlide: 0,
+      timerInterval: null,
+      timerSecondsLeft: 0,
+      timerRunning: false,
+
+      supervisionCriteria: [
+        "1. ความชัดเจนของจุดประสงค์กิจกรรมและสอดคล้องกับขอบข่ายด้านอาชีพและการรู้จักตนเอง",
+        "2. การสร้างบรรยากาศที่ผ่อนคลายและปลอดภัยทางใจ เน้นย้ำข้อตกลงทุกอาชีพมีความสำคัญ",
+        "3. การส่งเสริมให้ผู้เรียนคิดวิเคราะห์เชิงลึกด้วยคำถามปลายเปิด เชื่อมโยงความชอบสู่อาชีพ",
+        "4. การสนับสนุนการมีส่วนร่วมอย่างเท่าเทียมและถ้วนหน้า ปราศจากการเปรียบเทียบหรือตีกรอบ",
+        "5. การแสดงออกถึงความเคารพความแตกต่างหลากหลายของเป้าหมายอาชีพและความฝัน",
+        "6. การช่วยเหลือ แนะนำ และตอบคำถามผู้เรียนรายบุคคลอย่างเป็นกัลยาณมิตร",
+        "7. การควบคุมและแนะนำการใช้งานระบบสำรวจ HONGSON MyFuture ได้อย่างราบรื่น",
+        "8. การปกป้องการคุ้มครองความเป็นส่วนตัว ไม่แชร์ผลประเมินอาชีพในทิศทางเปรียบเทียบ",
+        "9. การบริหารจัดการสัดส่วนเวลาตามแผนในแต่ละขั้นตอนการจัดกิจกรรมได้เหมาะสม",
+        "10. การวัดและประเมินผลที่มุ่งเน้นเพื่อพัฒนาความก้าวหน้าและการวางแผนฝึกฝนทักษะ",
+        "11. การช่วยเหลือและให้ความใส่ใจต่อผู้เรียนที่มีข้อจำกัดในการสืบค้น คีย์ข้อมูล หรือการเขียน",
+        "12. คุณภาพของการสรุปบทเรียนและเชื่อมโยงสู่ทางเลือกการเรียนรู้และช่องทางปรึกษาต่อ"
+      ],
+
+      phasesData: []
+    };
+
+    const STORAGE_KEYS = {
+      checklist: "hongson_guidance_plan_teacher_checklist_v1",
+      postTeaching: "hongson_guidance_plan_post_teaching_v1",
+      supervision: "hongson_guidance_plan_supervision_v1",
+      uiState: "hongson_guidance_plan_ui_state_v1",
+      googleSheetsConfig: "hongson_guidance_plan_google_sheets_v1"
+    };
+
+    /* ==========================================
+       INITIALIZATION
+       ========================================== */
+    document.addEventListener("DOMContentLoaded", () => {
+      loadConfigToUI();
+      initializeDataTemplates();
+      applyEducationStageAdaptation();
+      renderTimelineAccordion();
+      renderChecklist();
+      renderSupervisionCriteria();
+      restoreSavedDrafts();
+
+      setTimelineDuration(PLAN_CONFIG.durationMinutes);
+
+      window.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && STATE.presentationActive) {
+          togglePresentationMode(false);
+        }
+      });
+
+      runSelfTests();
+    });
+
+    function loadConfigToUI() {
+      document.title = `${PLAN_CONFIG.planName} | ${PLAN_CONFIG.platformName}`;
+      document.getElementById("nav-platform").textContent = PLAN_CONFIG.platformName;
+      document.getElementById("nav-plan").textContent = PLAN_CONFIG.planName;
+      document.getElementById("plan-title").textContent = PLAN_CONFIG.planName;
+      document.getElementById("plan-subtitle").textContent = PLAN_CONFIG.lessonSubtitle;
+      document.getElementById("footer-platform").textContent = `แพลตฟอร์มการแนะแนวออนไลน์ ${PLAN_CONFIG.platformName}`;
+      document.getElementById("footer-version").textContent = `เอกสารเวอร์ชัน ${PLAN_CONFIG.documentVersion} | อัปเดตล่าสุด: ${PLAN_CONFIG.lastUpdated}`;
+
+      // Metadata card values
+      document.getElementById("meta-school").textContent = PLAN_CONFIG.schoolName || "กรุณาระบุในคอนฟิก";
+      document.getElementById("meta-teacher").textContent = PLAN_CONFIG.teacherName || "กรุณาระบุชื่อครู";
+      document.getElementById("meta-grade").textContent = `${PLAN_CONFIG.gradeLevel || "ม.1"} (ม.ต้น)`;
+      document.getElementById("meta-year").textContent = `ภาคเรียนที่ ${PLAN_CONFIG.semester || "-"} / ปีการศึกษา ${PLAN_CONFIG.academicYear || "2569"}`;
+      document.getElementById("meta-students").textContent = PLAN_CONFIG.studentCount ? `${PLAN_CONFIG.studentCount} คน` : "ไม่ระบุ";
+
+      setupResourceLink("btn-open-plan", PLAN_CONFIG.officialPlanUrl);
+      setupResourceLink("btn-open-discovery", PLAN_CONFIG.studentSelfDiscoveryUrl);
+
+      const targetUrl = PLAN_CONFIG.studentSelfDiscoveryUrl || "";
+      const urlBox = document.getElementById("url-copy-text");
+      if (targetUrl) {
+        urlBox.value = targetUrl;
+        document.getElementById("warning-missing-link").style.display = "none";
+        document.getElementById("btn-launch-primary").disabled = false;
+      } else {
+        urlBox.value = "ยังไม่ได้ตั้งค่าลิงก์ในระบบ";
+        document.getElementById("warning-missing-link").style.display = "flex";
+        document.getElementById("btn-launch-primary").disabled = true;
+      }
+    }
+
+    function setupResourceLink(btnId, url) {
+      const btn = document.getElementById(btnId);
+      if (!btn) return;
+
+      if (!url || url.trim() === "") {
+        btn.disabled = true;
+        btn.style.opacity = "0.5";
+        btn.onclick = (e) => {
+          e.preventDefault();
+          Swal.fire({
+            title: "ครูแนะแนวยังไม่ได้ตั้งค่า",
+            text: "ระบบไม่พบลิงก์ทรัพยากรตัวเลือกสำหรับปุ่มนี้ใน PLAN_CONFIG",
+            icon: "info",
+            confirmButtonColor: "#0d9488"
+          });
+        };
+      } else {
+        btn.disabled = false;
+        btn.style.opacity = "1";
+        btn.onclick = (e) => {
+          e.preventDefault();
+          if (validateUrlProtocol(url)) {
+            window.open(url, "_blank", "noopener,noreferrer");
+          } else {
+            Swal.fire("ข้อผิดพลาดด้านความปลอดภัย", "ลิงก์ระบุใช้โปรโตคอลไม่ปลอดภัย (อนุญาตเฉพาะ http และ https)", "error");
+          }
+        };
+      }
+    }
+
+    function validateUrlProtocol(url) {
+      if (!url) return false;
+      const lower = url.trim().toLowerCase();
+      if (lower.startsWith("http://") || lower.startsWith("https://") || lower.startsWith("./") || lower.startsWith("../") || !lower.includes(":")) {
+        if (lower.startsWith("javascript:") || lower.startsWith("data:")) {
+          return false;
+        }
+        return true;
+      }
+      return false;
+    }
+
+    /* ==========================================
+       EDUCATION STAGE ADAPTATIONS
+       ========================================== */
+    function initializeDataTemplates() {
+      STATE.phasesData = [
+        {
+          num: 1,
+          name: "เชื่อมโยงความฝันและพื้นที่ปลอดภัย",
+          nameTh: "ช่วงที่ 1 เชื่อมโยงความฝันและสร้างพื้นที่ปลอดภัย",
+          desc: "ทักทาย ต้อนรับสู่ห้องเรียนแนะแนว สร้างความอบอุ่นและกำหนดกติกาการให้เกียรติจินตนาการทางอาชีพของเพื่อนทุกคน",
+          actionsTeacher: "1. นำเข้าสู่บทเรียนโดยชวนคิดผ่านคำถาม 'โตขึ้นอยากเป็นอะไร หรือคิดว่าตนเองเก่งอะไร'<br>2. อธิบายจุดมุ่งหมายเพื่อการสำรวจโลกอาชีพในระดับ ม.1<br>3. ร่วมสรุปกฎเหล็กพื้นที่ปลอดภัย 6 ข้อเพื่อป้องกันการเปรียบเทียบหรือล้อเลียนในห้องเรียน",
+          actionsStudent: "1. สะท้อนมุมมองสั้นๆ เงียบๆ ส่วนตัวเกี่ยวกับเป้าหมายชีวิตเบื้องต้นในใจ<br>2. ตกลงและร่วมลงนาม in ใจกับกติกาพื้นที่ปลอดภัยประจำวิชาแนะแนว",
+          questions: "• การมีความฝันที่หลากหลายหรือยังไม่มีเป้าหมายที่ชัดเจนในระดับ ม.1 เป็นเรื่องปกติอย่างไร?<br>• ทำไมเราจึงต้องเคารพและไม่ล้อเลียนความฝันของผู้อื่น?",
+          evidence: "การสังเกตการมีส่วนร่วมและการรับฟังข้อตกลง",
+          resources: "สไลด์ข้อตกลงพื้นที่ปลอดภัย 6 ข้อ",
+          safety: "เน้นย้ำเรื่องความปลอดภัยทางอารมณ์ ไม่ซักไซ้หรือบังคับให้นักเรียนที่อายแสดงความเห็น",
+          adapt: "เปิดโอกาสให้เลือกพยักหน้า ยิ้ม หรือใช้วิธีโบกมือเพื่อแสดงการมีส่วนร่วมทางกายภาพได้สำหรับเด็กที่ขี้อายมาก"
+        },
+        {
+          num: 2,
+          name: "สำรวจความชอบและทักษะประจำวัน",
+          nameTh: "ช่วงที่ 2 ทบทวนความชอบและทักษะประทับใจ",
+          desc: "เชื่อมโยงงานอดิเรก กิจกรรมประทับใจในชีวิตประจำวัน กับกลุ่มทักษะทางอาชีพพื้นฐานผ่านใบงานสรุป 3-2-1",
+          actionsTeacher: "1. แจกใบงาน 'เข็มทิศทักษะและกลุ่มอาชีพของฉัน' รูปแบบ 3-2-1<br>2. ช่วยอธิบายคำจำกัดความของทักษะความถนัดอย่างเป็นรูปธรรม เหมาะกับความเข้าใจของเด็ก ม.1 (เช่น ทักษะการสื่อสาร, ช่างซ่อมบำรุง, ความใส่ใจ)",
+          actionsStudent: "1. ระบุ 3 งานอดิเรกหรือกิจกรรมที่ชอบทำแล้วรู้สึกดีที่สุดในรอบสัปดาห์<br>2. ระบุ 2 ทักษะความเก่งที่คิดว่าตนเองทำได้ดี (เช่น พับกระดาษ วาดรูป สรุปประเด็น พูดคุยสนุกสนาน)<br>3. ระบุ 1 อาชีพที่เพิ่งเคยได้ยินและรู้สึกตื่นเต้นสนใจ",
+          questions: "• กิจกรรมทั่วไปในชีวิตประจำวันสามารถแปลงเป็นทักษะที่ใช้ในการทำงานในอนาคตได้อย่างไรบ้าง?<br>• ความถนัดและความชอบของเรา สามารถเรียนรู้และปรับปรุงกันได้จริงหรือไม่?",
+          evidence: "ใบงานประเมินตนเอง 3-2-1 แบบสะท้อนคิด",
+          resources: "ใบงานกระดาษสรุป 'เข็มทิศทักษะ ม.1'",
+          safety: "ป้องกันไม่ให้นักเรียนพูดจาเปรียบเทียบหรือวิจารณ์ความถนัดหรือเกรดเฉลี่ยของเพื่อนในกลุ่ม",
+          adapt: "ให้ใช้วิธีการเขียนเป็นข้อสั้นๆ หรือวาดภาพลายเส้นสัญลักษณ์แทนการเขียนอธิบายยาวๆ ได้ตามความถนัด"
+        },
+        {
+          num: 3,
+          name: "สะท้อนคิดโลกกลุ่มอาชีพ",
+          nameTh: "ช่วงที่ 3 แลกเปลี่ยนทัศนะและสะท้อนทัศนคติโลกอาชีพ",
+          desc: "เปิดเวทีแลกเปลี่ยนพูดคุยกลุ่มย่อยอย่างเป็นกันเอง ตระหนักถึงความหลากหลายของกลุ่มงานและการมีเจตคติที่ดีต่ออาชีพการทำงาน",
+          actionsTeacher: "1. นำกิจกรรมล้อมวงเพื่อแลกเปลี่ยนความคิดเห็น สังเกตการณ์อย่างเป็นมิตร<br>2. ให้คำแนะนำเพิ่มเติมเกี่ยวกับกลุ่มอาชีพท้องถิ่นในแม่ฮ่องสอนและอาชีพบริการอื่นๆ",
+          actionsStudent: "1. แบ่งกลุ่ม 4-5 คน สลับกันเล่าความชอบจากใบงาน 3-2-1 ภายใต้บรรยากาศที่อบอุ่นและรับฟัง<br>2. ร่วมสะท้อนมุมมองเกี่ยวกับประเด็นความสำคัญของคุณค่าการประกอบอาชีพสุจริต",
+          questions: "• หากไม่มีอาชีพเก็บขยะ อาชีพเกษตรกร หรืออาชีพช่างซ่อม ชุมชนของเราจะเป็นอย่างไร?<br>• ทุกอาชีพช่วยเหลือสังคมในมุมมองที่ต่างกันอย่างไรบ้าง?",
+          evidence: "การสังเกตเจตคติและพฤติกรรมการฟังอย่างตั้งใจและแสดงความชื่นชมเพื่อน",
+          resources: "การ์ดภาพกลุ่มอาชีพที่หลากหลายและท้องถิ่น",
+          safety: "เน้นย้ำบรรยากาศความเห็นอกเห็นใจ (Empathy) ยืนหยัดและชื่นชมความสำคัญของอาชีพทุกระดับชั้น",
+          adapt: "อนุญาตให้นักเรียนบางคนแสดงออกทางคำพูดแทนการจับกลุ่มใหญ่สำหรับผู้เรียนที่ต้องการความเงียบ"
+        },
+        {
+          num: 4,
+          name: "แนะนำกลุ่มทางเลือกและทักษะจำเป็น",
+          nameTh: "ช่วงที่ 4 แนะนำกลุ่มทางเลือกการสืบค้นและฝึกฝนทักษะ ม.1",
+          desc: "แนะแนวข้อมูลกลุ่มการศึกษาและข้อมูลทักษะที่เหมาะสำหรับผู้เริ่มต้น ม.1 เพื่อวางแผนการฝึกฝนตนเองในเบื้องต้น",
+          actionsTeacher: "1. สรุปประเภทกลุ่มทักษะทางอาชีพและเชื่อมโยงสู่สายวิชาเรียน (ปวช. และ สายสามัญ ม.ปลาย)<br>2. แนะนำแหล่งเรียนรู้ที่ส่งเสริมอาชีพเพื่อกระตุ้นให้เยาวชน ม.1 ค้นคว้าต่อหลังจบคาบเรียน",
+          actionsStudent: "1. ทำความเข้าใจกลุ่มประเภทการเรียนและกลุ่มสาขาอาชีพ<br>2. กำหนดทิศทางวิชาเรียนหรือกิจกรรมชมรมที่ตนอยากเลือกทำเพื่อศึกษาและเสริมสร้างทักษะ",
+          questions: "• กลุ่มงานอาชีวศึกษา (สายอาชีพ) และสายสามัญ มีจุดเด่นการเน้นพัฒนาฝึกฝนทักษะแตกต่างกันอย่างไร?<br>• ทักษะชีวิตเบื้องต้นข้อใดที่จำเป็นสำหรับทุกอาชีพในโลกปัจจุบัน?",
+          evidence: "การบันทึกทางเลือกสายการเรียนหรืออาชีพที่สนใจ 2 อันดับในสมุด",
+          resources: "แผ่นพับหรือข้อมูลเปรียบเทียบทางเลือกการศึกษาวิชาชีพ",
+          safety: "ไม่พูดชี้นำหรือตีกรอบทางวิชาการและไม่จัดลำดับความเก่งของนักเรียนตามเป้าหมายปลายทาง",
+          adapt: "ใช้วิธีการชี้นำด้วยภาพสรุปอินโฟกราฟิกสีสันสดใสเพื่อให้เข้าใจง่ายสำหรับกลุ่มนักเรียน ม.1"
+        },
+        {
+          num: 5,
+          name: "ใช้ HONGSON MyFuture",
+          nameTh: "ช่วงที่ 5 สำรวจผ่านระบบดิจิทัล HONGSON MyFuture และกำหนดเป้าหมายก้าวแรก",
+          desc: "นักเรียนใช้งานแอปเพื่อประมวลผลความสนใจ และลงมือเขียนเป้าหมายการฝึกฝนทักษะ 1 ข้อพร้อมระบุที่ปรึกษาเพื่อรับคำแนะนำ",
+          actionsTeacher: "1. ให้คำแนะนำและช่วยเหลือด้านระบบอินเทอร์เน็ตในการเข้าใช้ HONGSON MyFuture<br>2. ควบคุมความปลอดภัยของข้อมูลส่วนบุคคลและเน้นย้ำเรื่องสิทธิ์ความเป็นส่วนตัวของหน้าจอผลลัพธ์",
+          actionsStudent: "1. ดำเนินกิจกรรมตอบคำถามเพื่อสำรวจความสนใจและทักษะเด่นของตนเองบนแอปพลิเคชันจนเสร็จภารกิจ<br>2. เขียนบันทึกสรุป 1 ทักษะที่จะลงมือฝึกฝน และ 1 บุคคลสำคัญที่จะเข้าไปพูดคุยปรึกษา (เช่น ผู้ปกครอง หรือครูรินดา)",
+          questions: "• ผลลัพธ์ 3 อาชีพเด่นจาก HONGSON MyFuture ตรงกับสิ่งที่เราเลือกในใบงาน 3-2-1 อย่างไรบ้าง?<br>• สิ่งเล็กๆ 1 อย่างที่สามารถเริ่มทำได้เพื่อฝึกทักษะอาชีพที่ชอบในสัปดาห์นี้คืออะไร?",
+          evidence: "สรุปเป้าหมายการลงมือทำ 1 ประเด็น และ ระบุที่ปรึกษาหลัก 1 ท่านอย่างชัดเจน",
+          resources: "แอปพลิเคชันเว็บแอป HONGSON MyFuture สำหรับนักเรียน",
+          safety: "เน้นย้ำว่าผลลัพธ์เป็นข้อมูลประกอบคำถามเพื่อการเรียนรู้ มิใช่สิ่งที่กำหนดอนาคตถาวร ห้ามล้อเลียนความเห็น",
+          adapt: "ให้เพื่อนสนิทช่วยเหลือเป็นคู่นำทางการสะท้อนคำศัพท์หรืออธิบายประโยคในควิซเพื่อซัพพอร์ตซึ่งกันและกัน"
+        }
+      ];
+    }
+
+    function applyEducationStageAdaptation() {
+      const outcomesBox = document.getElementById("stage-outcomes-content");
+      const diffBox = document.getElementById("stage-diff-content");
+      const listObjectives = document.getElementById("list-objectives");
+
+      // Setup default objectives KPA visual cards style tailored for Career Guidance (ม.1)
+      listObjectives.innerHTML = `
+        <li class="flex items-start gap-2">
+          <span class="bg-teal-150 text-teal-800 text-[10px] px-1.5 py-0.5 rounded font-bold uppercase mt-0.5 font-prompt">K</span>
+          <span>ระบุทักษะงานอดิเรก ความสนใจ และจุดแข็งของตนเองที่เกี่ยวข้องกับอาชีพได้อย่างน้อย 3 ประการ</span>
+        </li>
+        <li class="flex items-start gap-2">
+          <span class="bg-teal-150 text-teal-800 text-[10px] px-1.5 py-0.5 rounded font-bold uppercase mt-0.5 font-prompt">K</span>
+          <span>อธิบายความสำคัญและคุณค่าที่เท่าเทียมกัน of กลุ่มอาชีพที่หลากหลายในระดับชุมชนและประเทศได้</span>
+        </li>
+        <li class="flex items-start gap-2">
+          <span class="bg-teal-150 text-teal-800 text-[10px] px-1.5 py-0.5 rounded font-bold uppercase mt-0.5 font-prompt">K</span>
+          <span>ตระหนักว่าผลลัพธ์การประเมินอาชีพผ่านแอปพลิเคชันดิจิทัลเป็นข้อมูลเพื่อเป็นจุดเริ่มต้นในการศึกษาและไม่ใช่การตีกรอบความฝันถาวร</span>
+        </li>
+        <li class="flex items-start gap-2">
+          <span class="bg-emerald-100 text-emerald-800 text-[10px] px-1.5 py-0.5 rounded font-bold uppercase mt-0.5 font-prompt">P</span>
+          <span>เข้าใช้งานและดำเนินการตอบคำถามในระบบ HONGSON MyFuture จนเสร็จสมบูรณ์ด้วยความซื่อสัตย์</span>
+        </li>
+        <li class="flex items-start gap-2">
+          <span class="bg-emerald-100 text-emerald-800 text-[10px] px-1.5 py-0.5 rounded font-bold uppercase mt-0.5 font-prompt">P</span>
+          <span>ระบุอันดับกลุ่มอาชีพที่ตนสนใจพร้อมแนวทางการฝึกฝนทักษะเบื้องต้นได้อย่างน้อย 1 ข้อหลัก</span>
+        </li>
+        <li class="flex items-start gap-2">
+          <span class="bg-amber-100 text-amber-800 text-[10px] px-1.5 py-0.5 rounded font-bold uppercase mt-0.5 font-prompt">A</span>
+          <span>แสดงออกถึงเจตคติที่ดี ยินดีเคารพในคุณค่าอาชีพที่แตกต่างกันของเพื่อนร่วมห้องและในสังคม</span>
+        </li>
+        <li class="flex items-start gap-2">
+          <span class="bg-amber-100 text-amber-800 text-[10px] px-1.5 py-0.5 rounded font-bold uppercase mt-0.5 font-prompt">A</span>
+          <span>ระบุชื่อผู้ใหญ่หรือบุคคลสำคัญที่ปลอดภัยเพื่อปรึกษาและขอคำแนะนำทางเลือกอาชีพได้อย่างเหมาะสม</span>
+        </li>
+      `;
+
+      // Adapted outcomes for Grade 7 (ม.1) Career Guidance
+      outcomesBox.innerHTML = `
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+            <h4 class="font-bold text-teal-900 text-sm mb-1.5 flex items-center gap-1.5"><i class="fa-solid fa-user-gear"></i> ด้านการรู้จักตนเอง</h4>
+            <p class="text-xs text-gray-600">เข้าใจความชอบ งานอดิเรก และทักษะที่ใช้ทำสิ่งต่างๆ ประจำวัน เพื่อนำไปเชื่อมโยงกับทักษะวิชาชีพ</p>
+          </div>
+          <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+            <h4 class="font-bold text-teal-900 text-sm mb-1.5 flex items-center gap-1.5"><i class="fa-solid fa-graduation-cap"></i> ด้านการศึกษา</h4>
+            <p class="text-xs text-gray-600">มีความรู้ความเข้าใจเบื้องต้นเกี่ยวกับแผนสายการเรียนในระบบการศึกษาไทย ทั้งสายสามัญและสายอาชีวศึกษา</p>
+          </div>
+          <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+            <h4 class="font-bold text-teal-900 text-sm mb-1.5 flex items-center gap-1.5"><i class="fa-solid fa-briefcase"></i> ด้านอาชีพ</h4>
+            <p class="text-xs text-gray-600">เข้าใจประเภทของอาชีพความต้องการทางสังคม มีมุมมองอาชีพโลกยุคใหม่ที่กว้างขึ้น และเห็นคุณค่าอาชีพสุจริต</p>
+          </div>
+          <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+            <h4 class="font-bold text-teal-900 text-sm mb-1.5 flex items-center gap-1.5"><i class="fa-solid fa-users"></i> ด้านส่วนตัวและสังคม</h4>
+            <p class="text-xs text-gray-600">ยอมรับความเห็นที่ต่าง ไม่ล้อเลียนความชอบอาชีพของเพื่อน และเคารพเกียรติในความฝันของผู้อื่น</p>
+          </div>
+        </div>
+      `;
+
+      diffBox.innerHTML = `
+        <div class="bg-teal-50/30 p-4 rounded-xl border border-gray-200">
+          <h4 class="font-bold text-teal-900 text-sm mb-2"><i class="fa-solid fa-hand-holding-hand"></i> การสนับสนุนกลุ่มเรียนรู้เฉพาะหน้า ม.1</h4>
+          <p>ให้ความสำคัญเป็นพิเศษในการช่วยเหลือกลุ่มนักเรียนที่ยังนึกความฝันของตนไม่ออก ด้วยการชวนคิดวิเคราะห์กิจกรรมเบื้องต้น เช่น การเล่นเกม กีฬา หรือการช่วยเหลือผู้ปกครองทางบ้าน เพื่อนำไปสู่ทักษะพื้นฐานความถนัด</p>
+        </div>
+        <div class="bg-teal-50/30 p-4 rounded-xl border border-gray-200">
+          <h4 class="font-bold text-teal-900 text-sm mb-2"><i class="fa-solid fa-computer"></i> เทคนิคและอุปกรณ์แบบผสมผสาน</h4>
+          <p>หากเครื่องอุปกรณ์สื่อสารไม่ทั่วถึงในห้องเรียน แนะนำให้จัดระบบแบบเพื่อนช่วยเพื่อน ร่วมคิด แลกเปลี่ยนกระดาษใบงาน หรือสลับกันประเมินแอปอย่างเป็นระเบียบ</p>
+        </div>
+      `;
+    }
+
+    /* ==========================================
+       TIMELINE ENGINE (Relative border timeline styling)
+       ========================================== */
+    function renderTimelineAccordion() {
+      const container = document.getElementById("timeline-accordion");
+      const stepsVisual = document.getElementById("timeline-steps-visual");
+
+      container.innerHTML = "";
+      stepsVisual.innerHTML = "";
+
+      STATE.phasesData.forEach((phase, idx) => {
+        const duration = getPhaseTimeAllocated(phase.num, STATE.activeTimelineDuration);
+
+        // 1. Accordion phase cards using relative left border & absolute numbering
+        const card = document.createElement("div");
+        card.className = `relative pl-8 border-l-2 border-teal-200 phase-card-group${phase.num === 5 ? ' pb-2' : ' pb-4'}`;
+        card.id = `phase-card-${phase.num}`;
+
+        const isActive = idx === STATE.activePhase;
+
+        card.innerHTML = `
+          <div class="absolute -left-[17px] top-0 ${isActive ? 'bg-teal-600 text-white shadow-lg ring-4 ring-teal-100' : 'bg-gray-200 text-gray-600'} w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm cursor-pointer transition-all duration-200" onclick="togglePhaseCard(${idx})">
+            ${phase.num}
+          </div>
+          
+          <div class="bg-white rounded-xl border border-gray-200 shadow-sm overflow-hidden transition-all duration-200 ${isActive ? 'ring-2 ring-teal-500 border-teal-500' : ''}">
+            <div class="bg-gray-50 p-4 flex justify-between items-center cursor-pointer select-none" onclick="togglePhaseCard(${idx})">
+              <h4 class="font-bold text-gray-800 font-prompt text-base md:text-lg flex items-center gap-2">
+                <span>${phase.name}</span>
+                <span class="text-xs bg-gray-200 px-2 py-0.5 rounded-full text-gray-600 font-semibold font-mono" id="phase-badge-time-${phase.num}">${duration} นาที</span>
+              </h4>
+              <i class="fa-solid fa-angle-down text-gray-400 transition-transform duration-200 ${isActive ? 'rotate-180' : ''}"></i>
+            </div>
+            
+            <div class="p-5 border-t border-gray-100 text-sm text-gray-600 space-y-4 ${isActive ? 'block' : 'hidden'}" id="phase-body-${phase.num}">
+              <p class="font-semibold text-teal-900 border-l-2 border-teal-500 pl-2 bg-teal-50/50 py-1 rounded-r">${phase.desc}</p>
+              
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs mt-3">
+                <div class="bg-slate-50 p-3 rounded-lg border border-slate-200">
+                  <h5 class="font-bold text-teal-900 mb-1.5"><i class="fa-solid fa-chalkboard-user mr-1.5"></i> บทบาทของครู (ครูรินดา)</h5>
+                  <p class="leading-relaxed text-gray-600">${phase.actionsTeacher}</p>
+                </div>
+                <div class="bg-slate-50 p-3 rounded-lg border border-slate-200">
+                  <h5 class="font-bold text-teal-900 mb-1.5"><i class="fa-solid fa-user-pen mr-1.5"></i> บทบาทของนักเรียน</h5>
+                  <p class="leading-relaxed text-gray-600">${phase.actionsStudent}</p>
+                </div>
+                <div class="bg-slate-50 p-3 rounded-lg border border-slate-200">
+                  <h5 class="font-bold text-teal-900 mb-1.5"><i class="fa-solid fa-circle-question mr-1.5"></i> คำถามนำชวนคิด</h5>
+                  <p class="leading-relaxed text-gray-600">${phase.questions}</p>
+                </div>
+                <div class="bg-slate-50 p-3 rounded-lg border border-slate-200">
+                  <h5 class="font-bold text-teal-900 mb-1.5"><i class="fa-solid fa-certificate mr-1.5"></i> ชิ้นงาน / ประเมินผล</h5>
+                  <p class="leading-relaxed text-gray-600">${phase.evidence}</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+        container.appendChild(card);
+
+        // 2. Horizontal timeline step indicators
+        const stepNode = document.createElement("button");
+        stepNode.className = `flex-1 py-2 px-1 text-center border-b-2 font-bold transition-all ${isActive ? 'border-teal-600 text-teal-700 bg-teal-50/30' : 'border-gray-200 text-gray-400 hover:text-gray-600'}`;
+        stepNode.onclick = () => selectPhaseFromProgress(idx);
+        stepNode.innerHTML = `
+          <span class="block font-mono text-sm">${phase.num}</span>
+          <span class="hidden md:inline-block text-[10px] tracking-tight font-prompt font-normal">${phase.name}</span>
+          <span class="block text-[10px] font-mono font-bold text-gray-500">${duration} น.</span>
+        `;
+        stepsVisual.appendChild(stepNode);
+      });
+    }
+
+    function getPhaseTimeAllocated(phaseNum, totalMinutes) {
+      if (totalMinutes === 50) {
+        switch (phaseNum) {
+          case 1: return 4;
+          case 2: return 7;
+          case 3: return 7;
+          case 4: return 7;
+          case 5: return 25;
+          default: return 0;
+        }
+      } else if (totalMinutes === 100) {
+        switch (phaseNum) {
+          case 1: return 10;
+          case 2: return 20;
+          case 3: return 20;
+          case 4: return 20;
+          case 5: return 30;
+          default: return 0;
+        }
+      } else {
+        // default 60
+        switch (phaseNum) {
+          case 1: return 5;
+          case 2: return 10;
+          case 3: return 10;
+          case 4: return 10;
+          case 5: return 25;
+          default: return 0;
+        }
+      }
+    }
+
+    function togglePhaseCard(idx) {
+      if (STATE.activePhase === idx) {
+        STATE.activePhase = -1; // collapse
+      } else {
+        STATE.activePhase = idx;
+      }
+      renderTimelineAccordion();
+    }
+
+    function selectPhaseFromProgress(idx) {
+      STATE.activePhase = idx;
+      renderTimelineAccordion();
+    }
+
+    function setTimelineDuration(minutes) {
+      STATE.activeTimelineDuration = minutes;
+
+      document.getElementById("btn-time-50").className = "px-2.5 py-1 text-xs font-bold rounded transition-colors text-gray-600 hover:text-gray-900";
+      document.getElementById("btn-time-60").className = "px-2.5 py-1 text-xs font-bold rounded transition-colors text-gray-600 hover:text-gray-900";
+      document.getElementById("btn-time-100").className = "px-2.5 py-1 text-xs font-bold rounded transition-colors text-gray-600 hover:text-gray-900";
+
+      if (minutes === 50) {
+        document.getElementById("btn-time-50").className = "px-2.5 py-1 text-xs font-bold rounded bg-teal-600 text-white shadow-sm";
+      } else if (minutes === 100) {
+        document.getElementById("btn-time-100").className = "px-2.5 py-1 text-xs font-bold rounded bg-teal-600 text-white shadow-sm";
+      } else {
+        document.getElementById("btn-time-60").className = "px-2.5 py-1 text-xs font-bold rounded bg-teal-600 text-white shadow-sm";
+      }
+
+      renderTimelineAccordion();
+    }
+
+    /* ==========================================
+       HONGSON MyFuture CLOUD INTEGRATIONS
+       ========================================== */
+    function launchApp() {
+      const url = PLAN_CONFIG.studentSelfDiscoveryUrl || "";
+      if (url && validateUrlProtocol(url)) {
+        window.open(url, "_blank", "noopener,noreferrer");
+      } else {
+        Swal.fire("ข้อผิดพลาด", "ไม่สามารถเปิดระบบสำรวจได้เนื่องจากคุณครูไม่ได้ระบุลิงก์ลงทะเบียนในระบบ", "error");
+      }
+    }
+
+    function copyUrl() {
+      const url = PLAN_CONFIG.studentSelfDiscoveryUrl || "";
+      const indicator = document.getElementById("copy-status-indicator");
+
+      if (!url) {
+        Swal.fire("คำเตือน", "ยังไม่มีลิงก์สำหรับคัดลอกในระบบจัดแผนงาน", "warning");
+        return;
+      }
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url)
+          .then(() => {
+            showCopySuccess(indicator);
+          })
+          .catch(() => {
+            fallbackCopyToClipboard(url, indicator);
+          });
+      } else {
+        fallbackCopyToClipboard(url, indicator);
+      }
+    }
+
+    function fallbackCopyToClipboard(text, indicator) {
+      try {
+        const textArea = document.createElement("textarea");
+        textArea.value = text;
+        textArea.style.position = "fixed";
+        document.body.appendChild(textArea);
+        textArea.focus();
+        textArea.select();
+        const successful = document.execCommand('copy');
+        document.body.removeChild(textArea);
+        if (successful) {
+          showCopySuccess(indicator);
+        } else {
+          indicator.textContent = "คัดลอกล้มเหลว";
+          indicator.style.color = "#EF4444";
+        }
+      } catch (err) {
+        indicator.textContent = "คัดลอกล้มเหลว";
+        indicator.style.color = "#EF4444";
+      }
+    }
+
+    function showCopySuccess(elem) {
+      elem.textContent = "✓ คัดลอกสำเร็จ";
+      elem.style.color = "#10B981";
+      Swal.fire({
+        toast: true,
+        position: 'top-end',
+        icon: 'success',
+        title: 'คัดลอกลิงก์เรียบร้อยแล้ว',
+        showConfirmButton: false,
+        timer: 1500
+      });
+      setTimeout(() => { elem.textContent = ""; }, 2500);
+    }
+
+    /* ==========================================
+       TEACHER CHECKLIST
+       ========================================== */
+    const checklistItems = [
+      { id: "item-test-link", text: "ทดสอบการเชื่อมโยงระบบค้นหาโลกอาชีพ HONGSON MyFuture ได้สมบูรณ์ก่อนเปิดการสอนจริง" },
+      { id: "item-test-student-devices", text: "ตรวจสอบระบบสัญญาณอินเทอร์เน็ตบนแท็บเล็ต/มือถือนักเรียน และวางคิวอาร์โค้ดหน้าห้อง" },
+      { id: "item-confirm-offline", text: "จัดเตรียมใบงานกระดาษเข็มทิศทักษะ ม.1 3-2-1 สำรองไว้ครบตามรายรายวิชา" },
+      { id: "item-privacy", text: "ทบทวนนโยบายคุ้มครองความเป็นส่วนตัว ไม่แชร์ความฝันนักเรียนในมุมมองตลกขบขันทางลบ" },
+      { id: "item-presentation-tools", text: "ทดสอบการเปิดสื่อในห้องเรียนผ่านโหมดนำเสนอขึ้นจอหน้าห้องให้ชัดเจน" },
+      { id: "item-absent-plan", text: "เตรียมแนวทางให้เด็กแนะแนวที่ขาดคาบเรียนสแกนประเมินนอกเวลาเพื่อความครอบคลุม" }
+    ];
+
+    // Checkbox mapping
+    function renderChecklist() {
+      const container = document.getElementById("checklist-container");
+      container.innerHTML = "";
+
+      let savedChecked = {};
+      try {
+        const stored = localStorage.getItem(STORAGE_KEYS.checklist);
+        if (stored) savedChecked = JSON.parse(stored);
+      } catch (e) {
+        console.warn("Storage checklist load warn: ", e);
+      }
+
+      checklistItems.forEach(item => {
+        const div = document.createElement("div");
+        const isChecked = savedChecked[item.id];
+
+        div.className = `flex items-start gap-2.5 p-3 rounded-lg border text-xs cursor-pointer transition-all duration-150 ${isChecked ? 'bg-teal-50 border-teal-200 text-teal-900' : 'bg-slate-50 border-slate-200 text-slate-700 hover:bg-slate-100'}`;
+        div.id = `checklist-card-${item.id}`;
+
+        div.innerHTML = `
+          <input type="checkbox" id="${item.id}" ${isChecked ? "checked" : ""} class="w-4 h-4 mt-0.5 cursor-pointer accent-teal-600" onclick="toggleChecklistItem('${item.id}', event)">
+          <span class="font-medium leading-normal flex-1 select-none ${isChecked ? 'line-through opacity-70' : ''}">${item.text}</span>
+        `;
+
+        div.addEventListener("click", (e) => {
+          if (e.target.tagName !== "INPUT") {
+            const cb = div.querySelector("input");
+            cb.checked = !cb.checked;
+            toggleChecklistItem(item.id, e);
+          }
+        });
+
+        container.appendChild(div);
+      });
+    }
+
+    function toggleChecklistItem(id, event) {
+      try {
+        const cb = document.getElementById(id);
+        const card = document.getElementById(`checklist-card-${id}`);
+        const label = card.querySelector("span");
+
+        if (cb.checked) {
+          card.className = "flex items-start gap-2.5 p-3 rounded-lg border text-xs cursor-pointer transition-all duration-150 bg-teal-50 border-teal-200 text-teal-900";
+          label.classList.add("line-through", "opacity-70");
+        } else {
+          card.className = "flex items-start gap-2.5 p-3 rounded-lg border text-xs cursor-pointer transition-all duration-150 bg-slate-50 border-slate-200 text-slate-700 hover:bg-slate-100";
+          label.classList.remove("line-through", "opacity-70");
+        }
+
+        let currentChecked = {};
+        const stored = localStorage.getItem(STORAGE_KEYS.checklist);
+        if (stored) currentChecked = JSON.parse(stored);
+
+        currentChecked[id] = cb.checked;
+        localStorage.setItem(STORAGE_KEYS.checklist, JSON.stringify(currentChecked));
+
+        showChecklistSaveTime();
+      } catch (err) {
+        console.error("Checklist write err: ", err);
+      }
+    }
+
+    function showChecklistSaveTime() {
+      const indicator = document.getElementById("checklist-save-indicator");
+      const d = new Date();
+      const timeStr = d.toTimeString().split(' ')[0];
+      indicator.textContent = `✓ บันทึกร่างแบบเรียลไทม์แล้วเมื่อ ${timeStr}`;
+    }
+
+    /* ==========================================
+       FORMS TABS & AUTO-SAVE
+       ========================================== */
+    function switchFormTab(tabName) {
+      const tabs = {
+        'reflection': {
+          buttonId: 'tab-reflection',
+          panelId: 'panel-reflection',
+          activeClass: 'px-4 py-2 text-sm font-bold rounded-lg text-teal-800 bg-white shadow-sm border border-teal-200 transition-all duration-150'
+        },
+        'supervision': {
+          buttonId: 'tab-supervision',
+          panelId: 'panel-supervision',
+          activeClass: 'px-4 py-2 text-sm font-bold rounded-lg text-purple-800 bg-white shadow-sm border border-purple-200 transition-all duration-150'
+        },
+        'google-sheets': {
+          buttonId: 'tab-google-sheets',
+          panelId: 'panel-google-sheets',
+          activeClass: 'px-4 py-2 text-sm font-bold rounded-lg text-emerald-800 bg-white shadow-sm border border-emerald-200 transition-all duration-150'
+        }
+      };
+
+      const inactiveClass = 'px-4 py-2 text-sm font-bold rounded-lg text-gray-600 hover:bg-white/50 transition-all duration-150';
+
+      Object.keys(tabs).forEach(name => {
+        const config = tabs[name];
+        const btn = document.getElementById(config.buttonId);
+        const panel = document.getElementById(config.panelId);
+
+        if (!btn || !panel) return;
+
+        if (name === tabName) {
+          btn.className = config.activeClass;
+          btn.setAttribute("aria-selected", "true");
+          panel.classList.add("active");
+          panel.style.display = "block";
+        } else {
+          btn.className = inactiveClass;
+          btn.setAttribute("aria-selected", "false");
+          panel.classList.remove("active");
+          panel.style.display = "none";
+        }
+      });
+    }
+
+    function renderSupervisionCriteria() {
+      const container = document.getElementById("obs-list-container");
+      container.innerHTML = "";
+
+      STATE.supervisionCriteria.forEach((criterion, idx) => {
+        const div = document.createElement("div");
+        div.className = "obs-row p-3 bg-white border border-gray-200 rounded-lg text-xs md:flex md:justify-between md:items-center gap-4 space-y-2 md:space-y-0";
+        div.innerHTML = `
+          <div class="font-semibold text-gray-700 max-w-lg leading-normal">${criterion}</div>
+          <div class="flex flex-wrap gap-3 items-center">
+            <label class="flex items-center gap-1 cursor-pointer">
+              <input type="radio" name="obs-item-${idx}" value="clearly" onclick="autoSaveSupervisionDraft()" class="accent-purple-600 w-4 h-4"> เห็นได้ชัด
+            </label>
+            <label class="flex items-center gap-1 cursor-pointer">
+              <input type="radio" name="obs-item-${idx}" value="partially" onclick="autoSaveSupervisionDraft()" class="accent-purple-600 w-4 h-4"> บางส่วน
+            </label>
+            <label class="flex items-center gap-1 cursor-pointer">
+              <input type="radio" name="obs-item-${idx}" value="none" onclick="autoSaveSupervisionDraft()" class="accent-purple-600 w-4 h-4"> ยังไม่ปรากฏ
+            </label>
+            <label class="flex items-center gap-1 cursor-pointer">
+              <input type="radio" name="obs-item-${idx}" value="not-obs" onclick="autoSaveSupervisionDraft()" class="accent-purple-600 w-4 h-4"> N/A
+            </label>
+          </div>
+        `;
+        container.appendChild(div);
+      });
+    }
+
+    function restoreSavedDrafts() {
+      try {
+        const storedRef = localStorage.getItem(STORAGE_KEYS.postTeaching);
+        if (storedRef) {
+          const data = JSON.parse(storedRef);
+          const fields = [
+            'ref-date', 'ref-class', 'ref-total-students', 'ref-present-students',
+            'ref-completed-students', 'ref-outcomes', 'ref-strengths', 'ref-barriers',
+            'ref-devices', 'ref-follow-up', 'ref-remediation', 'ref-next-actions',
+            'ref-suggestions', 'ref-status'
+          ];
+          fields.forEach(f => {
+            const el = document.getElementById(f);
+            if (el && data[f] !== undefined) el.value = data[f];
+          });
+        }
+      } catch (err) {
+        console.warn("Restore reflection draft error: ", err);
+      }
+
+      try {
+        const storedSup = localStorage.getItem(STORAGE_KEYS.supervision);
+        if (storedSup) {
+          const data = JSON.parse(storedSup);
+          const textFields = [
+            'sup-date', 'sup-teacher', 'sup-observer', 'sup-position', 'sup-class',
+            'sup-students', 'sup-time', 'sup-context', 'sup-strengths', 'sup-develop',
+            'sup-suggestions', 'sup-follow', 'sup-sign-name', 'sup-status'
+          ];
+          textFields.forEach(f => {
+            const el = document.getElementById(f);
+            if (el && data[f] !== undefined) el.value = data[f];
+          });
+
+          if (data.observations) {
+            data.observations.forEach((val, idx) => {
+              if (val) {
+                const radio = document.querySelector(`input[name="obs-item-${idx}"][value="${val}"]`);
+                if (radio) radio.checked = true;
+              }
+            });
+          }
+        }
+      } catch (err) {
+        console.warn("Restore supervision draft error: ", err);
+      }
+
+      // Input event attachments
+      document.querySelectorAll("#form-post-teaching input, #form-post-teaching textarea, #form-post-teaching select").forEach(el => {
+        el.addEventListener("input", autoSaveReflectionDraft);
+      });
+      document.querySelectorAll("#form-supervision input, #form-supervision textarea, #form-supervision select").forEach(el => {
+        el.addEventListener("input", autoSaveSupervisionDraft);
+      });
+
+      // Restore Google Sheets endpoint config
+      try {
+        const storedUrl = localStorage.getItem(STORAGE_KEYS.googleSheetsConfig);
+        if (storedUrl) {
+          PLAN_CONFIG.appsScriptEndpoint = storedUrl;
+          PLAN_CONFIG.enableOnlineSubmission = true;
+          
+          const urlInput = document.getElementById("input-apps-script-url");
+          if (urlInput) urlInput.value = storedUrl;
+          
+          updateSheetsConnectionUI(storedUrl);
+        } else {
+          updateSheetsConnectionUI("");
+        }
+      } catch (err) {
+        console.warn("Restore sheets config error: ", err);
+      }
+
+      const codeBlock = document.getElementById("apps-script-code-block");
+      if (codeBlock) {
+        codeBlock.value = APPS_SCRIPT_TEMPLATE_CODE;
+      }
+
+      // Initially hide supervision panel rendering properly
+      document.getElementById("panel-supervision").style.display = "none";
+      document.getElementById("panel-google-sheets").style.display = "none";
+    }
+
+    function autoSaveReflectionDraft() {
+      try {
+        const data = {};
+        const fields = [
+          'ref-date', 'ref-class', 'ref-total-students', 'ref-present-students',
+          'ref-completed-students', 'ref-outcomes', 'ref-strengths', 'ref-barriers',
+          'ref-devices', 'ref-follow-up', 'ref-remediation', 'ref-next-actions',
+          'ref-suggestions', 'ref-status'
+        ];
+        fields.forEach(f => {
+          const el = document.getElementById(f);
+          if (el) data[f] = el.value;
+        });
+        localStorage.setItem(STORAGE_KEYS.postTeaching, JSON.stringify(data));
+        showFormSavedTime("ref-local-status", "local");
+      } catch (e) {
+        console.error("Reflection save error: ", e);
+      }
+    }
+
+    function autoSaveSupervisionDraft() {
+      try {
+        const data = {};
+        const textFields = [
+          'sup-date', 'sup-teacher', 'sup-observer', 'sup-position', 'sup-class',
+          'sup-students', 'sup-time', 'sup-context', 'sup-strengths', 'sup-develop',
+          'sup-suggestions', 'sup-follow', 'sup-sign-name', 'sup-status'
+        ];
+        textFields.forEach(f => {
+          const el = document.getElementById(f);
+          if (el) data[f] = el.value;
+        });
+
+        data.observations = [];
+        STATE.supervisionCriteria.forEach((_, idx) => {
+          const rad = document.querySelector(`input[name="obs-item-${idx}"]:checked`);
+          data.observations.push(rad ? rad.value : null);
+        });
+
+        localStorage.setItem(STORAGE_KEYS.supervision, JSON.stringify(data));
+        showFormSavedTime("sup-local-status", "local");
+      } catch (e) {
+        console.error("Supervision save error: ", e);
+      }
+    }
+
+    function showFormSavedTime(indicatorId, type = "local") {
+      const el = document.getElementById(indicatorId);
+      if (!el) return;
+      const d = new Date();
+      const timeStr = d.toTimeString().split(' ')[0];
+      if (type === "local") {
+        el.innerHTML = `💾 บันทึกร่างในเครื่องอัตโนมัติแล้ว (${timeStr})`;
+      } else {
+        el.textContent = `✓ ส่งข้อมูลสำเร็จเมื่อ ${timeStr}`;
+      }
+    }
+
+    function confirmClearLocalData() {
+      Swal.fire({
+        title: "ล้างประวัติการกรอกทั้งหมด?",
+        text: "ระบบจะทำการลบบันทึกประวัติและฟอร์มร่างของครูแนะแนวในเบราว์เซอร์เครื่องนี้ทั้งหมด (ไม่สามารถกู้คืนได้)",
+        icon: "warning",
+        showCancelButton: true,
+        confirmButtonColor: "#d33",
+        cancelButtonColor: "#3085d6",
+        confirmButtonText: "ล้างประวัติทั้งหมด",
+        cancelButtonText: "ยกเลิก"
+      }).then((result) => {
+        if (result.isConfirmed) {
+          try {
+            localStorage.removeItem(STORAGE_KEYS.checklist);
+            localStorage.removeItem(STORAGE_KEYS.postTeaching);
+            localStorage.removeItem(STORAGE_KEYS.supervision);
+            localStorage.removeItem(STORAGE_KEYS.uiState);
+            localStorage.removeItem(STORAGE_KEYS.googleSheetsConfig);
+            Swal.fire("ล้างเรียบร้อย!", "ระบบจะรีโหลดหน้าต่างเพื่อเริ่มระบบใหม่", "success").then(() => {
+              window.location.reload();
+            });
+          } catch (e) {
+            Swal.fire("ขัดข้อง", "ไม่สามารถรีเซ็ตได้", "error");
+          }
+        }
+      });
+    }
+
+    /* ==========================================
+       GOOGLE APPS SCRIPT GATEWAY
+       ========================================== */
+    function validateSubmissionPayload(payload, type, silent = false) {
+      if (!payload) return false;
+      const forbiddenKeys = ['studentName', 'riasecScore', 'studentScore', 'studentId'];
+      const dataKeys = Object.keys(payload);
+      for (let k of dataKeys) {
+        if (forbiddenKeys.some(fk => k.toLowerCase().includes(fk.toLowerCase()))) {
+          if (!silent) {
+            console.warn(`CORS Validation Block: Forbidden parameter (${k}) found in payload`);
+          }
+          return false;
+        }
+      }
+      if (!payload.recordType || !payload.version || !payload.timestamp) {
+        if (!silent) {
+          console.warn("Validation error: missing essential submission metadata keys");
+        }
+        return false;
+      }
+      return true;
+    }
+
+    function submitReflectionOnline() {
+      if (!PLAN_CONFIG.enableOnlineSubmission || !PLAN_CONFIG.appsScriptEndpoint) {
+        Swal.fire("จำกัดการส่งออนไลน์", "ระบบส่งคลาวด์ออนไลน์ถูกระงับการสตรีมมิ่ง (ปิดใช้ตามปกติ/ไม่ได้กำหนด Endpoint ลิงก์ใน PLAN_CONFIG)\n\nระบบเก็บบันทึกประวัติเป็นแบบร่างเรียบร้อยแล้วและสั่งพิมพ์รายงานได้ปกติ", "info");
+        return;
+      }
+
+      const payload = {
+        recordType: "TEACHER_REFLECTION",
+        version: PLAN_CONFIG.documentVersion,
+        timestamp: new Date().toISOString(),
+        config: {
+          schoolName: PLAN_CONFIG.schoolName,
+          teacherName: PLAN_CONFIG.teacherName,
+          gradeLevel: PLAN_CONFIG.gradeLevel
+        },
+        data: {}
+      };
+
+      const fields = [
+        'ref-date', 'ref-class', 'ref-total-students', 'ref-present-students',
+        'ref-completed-students', 'ref-outcomes', 'ref-strengths', 'ref-barriers',
+        'ref-devices', 'ref-follow-up', 'ref-remediation', 'ref-next-actions',
+        'ref-suggestions', 'ref-status'
+      ];
+      fields.forEach(f => {
+        const el = document.getElementById(f);
+        if (el) payload.data[f] = el.value;
+      });
+
+      transmitPayload(payload, "ref-save-status");
+    }
+
+    function submitSupervisionOnline() {
+      if (!PLAN_CONFIG.enableOnlineSubmission || !PLAN_CONFIG.appsScriptEndpoint) {
+        Swal.fire("จำกัดการส่งออนไลน์", "ระบบประเมินนิเทศออนไลน์ถูกจำกัดการทำงาน (ปิดใช้ตามปกติ/ไม่ได้กำหนด Endpoint ลิงก์ใน PLAN_CONFIG)\n\nระบบประเมินนิเทศของคุณได้รับการบันทึกร่างลงเครื่องเรียบร้อย", "info");
+        return;
+      }
+
+      const payload = {
+        recordType: "SUPERVISION_REPORT",
+        version: PLAN_CONFIG.documentVersion,
+        timestamp: new Date().toISOString(),
+        config: {
+          schoolName: PLAN_CONFIG.schoolName,
+          teacherName: PLAN_CONFIG.teacherName
+        },
+        data: {
+          observations: []
+        }
+      };
+
+      const textFields = [
+        'sup-date', 'sup-teacher', 'sup-observer', 'sup-position', 'sup-class',
+        'sup-students', 'sup-time', 'sup-context', 'sup-strengths', 'sup-develop',
+        'sup-suggestions', 'sup-follow', 'sup-sign-name', 'sup-status'
+      ];
+      textFields.forEach(f => {
+        const el = document.getElementById(f);
+        if (el) payload.data[f] = el.value;
+      });
+
+      STATE.supervisionCriteria.forEach((_, idx) => {
+        const rad = document.querySelector(`input[name="obs-item-${idx}"]:checked`);
+        payload.data.observations.push(rad ? rad.value : null);
+      });
+
+      transmitPayload(payload, "sup-save-status");
+    }
+
+    function transmitPayload(payload, indicatorId) {
+      const indicator = document.getElementById(indicatorId);
+      if (!validateSubmissionPayload(payload, payload.recordType)) {
+        Swal.fire("การคุ้มครองข้อมูลเด็กบล็อก", "ห้ามระบุชื่อเด็กหรือประวัติคะแนนความถนัดเด็กในแพ็กเก็ตส่งออก", "error");
+        return;
+      }
+
+      if (indicator) {
+        indicator.textContent = "กำลังส่งออนไลน์...";
+        indicator.style.color = "#3B82F6";
+      }
+
+      Swal.fire({
+        title: "กำลังจัดส่งข้อมูลเข้าเซิร์ฟเวอร์...",
+        didOpen: () => Swal.showLoading()
+      });
+
+      fetch(PLAN_CONFIG.appsScriptEndpoint, {
+        method: "POST",
+        mode: "cors",
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify(payload)
+      })
+        .then(res => {
+          if (!res.ok) throw new Error("HTTP " + res.status);
+          return res.json();
+        })
+        .then(() => {
+          if (indicator) {
+            showFormSavedTime(indicatorId, "online");
+            indicator.style.color = "#10B981";
+          }
+          Swal.fire("สำเร็จ!", "ส่งข้อมูลเข้าระบบ Google Sheet ดิจิทัลเรียบร้อย", "success");
+        })
+        .catch(err => {
+          console.error("Submit error: ", err);
+          if (indicator) {
+            indicator.textContent = "✖ ส่งล้มเหลว (บันทึกร่างออฟไลน์แล้ว)";
+            indicator.style.color = "#EF4444";
+          }
+          Swal.fire("ออฟไลน์สำรอง", "ไม่สามารถส่งออนไลน์ได้ชั่วคราว ข้อมูลร่างได้รับการบันทึกเก็บในบราวเซอร์ของคุณเรียบร้อย", "warning");
+        });
+    }
+
+    /* ==========================================
+       GOOGLE APPS SCRIPT GATEWAY CODE TEMPLATE
+       ========================================== */
+    const APPS_SCRIPT_TEMPLATE_CODE = `function doPost(e) {
+  try {
+    var jsonString = e.postData.contents;
+    var payload = JSON.parse(jsonString);
+    
+    var doc = SpreadsheetApp.getActiveSpreadsheet();
+    var recordType = payload.recordType; // "TEACHER_REFLECTION" or "SUPERVISION_REPORT"
+    var timestamp = payload.timestamp;
+    var version = payload.version;
+    var config = payload.config || {};
+    var data = payload.data || {};
+    
+    var sheetName = "";
+    var headers = [];
+    var rowData = [];
+    
+    if (recordType === "TEACHER_REFLECTION") {
+      sheetName = "บันทึกหลังจัดกิจกรรม";
+      headers = [
+        "เวลาที่บันทึก", "รุ่นเอกสาร", "โรงเรียน", "ชื่อครู", "ระดับชั้นที่ตั้งค่า",
+        "วันที่จัดกิจกรรม", "ระดับชั้นห้องเรียน", "นักเรียนทั้งหมด", "เข้าร่วมจริง", "ทำแบบประเมินเสร็จ",
+        "1. ผลลัพธ์ผู้เรียน", "2. จุดเด่นผู้เรียน", "3. ปัญหาอุปสรรค", "4. ปัญหาอุปกรณ์",
+        "5. ประเด็นติดตาม", "6. แนวทางซ่อมเสริม", "7. สิ่งที่ควรปรับปรุง", "8. ข้อเสนอแนะ", "สถานะฟอร์ม"
+      ];
+      rowData = [
+        timestamp, version, config.schoolName, config.teacherName, config.gradeLevel,
+        data['ref-date'], data['ref-class'], data['ref-total-students'], data['ref-present-students'], data['ref-completed-students'],
+        data['ref-outcomes'], data['ref-strengths'], data['ref-barriers'], data['ref-devices'],
+        data['ref-follow-up'], data['ref-remediation'], data['ref-next-actions'], data['ref-suggestions'], data['ref-status']
+      ];
+    } else if (recordType === "SUPERVISION_REPORT") {
+      sheetName = "แบบนิเทศการสอน";
+      headers = [
+        "เวลาที่บันทึก", "รุ่นเอกสาร", "โรงเรียน", "ชื่อครูผู้รับนิเทศ", "ชื่อผู้นิเทศ", "ตำแหน่ง",
+        "วันที่นิเทศ", "ระดับชั้นห้องเรียน", "จำนวนนักเรียน", "ช่วงเวลา", "บริบทห้องเรียน",
+        "คะแนนข้อ 1", "คะแนนข้อ 2", "คะแนนข้อ 3", "คะแนนข้อ 4", "คะแนนข้อ 5", "คะแนนข้อ 6",
+        "คะแนนข้อ 7", "คะแนนข้อ 8", "คะแนนข้อ 9", "คะแนนข้อ 10", "คะแนนข้อ 11", "คะแนนข้อ 12",
+        "จุดเด่นที่น่าชื่นชม", "ประเด็นที่ควรปรับปรุง", "ข้อเสนอแนะผู้นิเทศ", "การติดตามครั้งถัดไป", "ลงนามผู้นิเทศ", "สถานะฟอร์ม"
+      ];
+      
+      var obs = data.observations || [];
+      rowData = [
+        timestamp, version, config.schoolName, data['sup-teacher'], data['sup-observer'], data['sup-position'],
+        data['sup-date'], data['sup-class'], data['sup-students'], data['sup-time'], data['sup-context']
+      ];
+      for (var i = 0; i < 12; i++) {
+        rowData.push(obs[i] || "");
+      }
+      rowData.push(
+        data['sup-strengths'], data['sup-develop'], data['sup-suggestions'], data['sup-follow'], data['sup-sign-name'], data['sup-status']
+      );
+    } else if (recordType === "PING") {
+      return ContentService.createTextOutput(JSON.stringify({ status: "success", message: "เชื่อมต่อสำเร็จ!" }))
+        .setMimeType(ContentService.MimeType.JSON);
+    } else {
+      return ContentService.createTextOutput(JSON.stringify({ status: "error", message: "Unknown record type" }))
+        .setMimeType(ContentService.MimeType.JSON);
+    }
+    
+    var sheet = doc.getSheetByName(sheetName);
+    if (!sheet) {
+      sheet = doc.insertSheet(sheetName);
+      sheet.appendRow(headers);
+      sheet.getRange(1, 1, 1, headers.length).setFontWeight("bold").setBackground("#E2E8F0");
+    }
+    
+    sheet.appendRow(rowData);
+    
+    return ContentService.createTextOutput(JSON.stringify({ status: "success", message: "Data saved successfully" }))
+      .setMimeType(ContentService.MimeType.JSON);
+      
+  } catch (error) {
+    return ContentService.createTextOutput(JSON.stringify({ status: "error", message: error.toString() }))
+      .setMimeType(ContentService.MimeType.JSON);
+  }
+}`;
+
+    function copyAppsScriptCode() {
+      const codeBlock = document.getElementById("apps-script-code-block");
+      if (!codeBlock) return;
+      
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(codeBlock.value)
+          .then(() => {
+            Swal.fire({
+              toast: true,
+              position: 'top-end',
+              icon: 'success',
+              title: 'คัดลอกโค้ดเรียบร้อยแล้ว',
+              showConfirmButton: false,
+              timer: 1500
+            });
+          })
+          .catch(() => {
+            fallbackCopyText(codeBlock.value);
+          });
+      } else {
+        fallbackCopyText(codeBlock.value);
+      }
+    }
+
+    function fallbackCopyText(text) {
+      try {
+        const textArea = document.createElement("textarea");
+        textArea.value = text;
+        textArea.style.position = "fixed";
+        document.body.appendChild(textArea);
+        textArea.focus();
+        textArea.select();
+        const successful = document.execCommand('copy');
+        document.body.removeChild(textArea);
+        if (successful) {
+          Swal.fire({
+            toast: true,
+            position: 'top-end',
+            icon: 'success',
+            title: 'คัดลอกโค้ดเรียบร้อยแล้ว',
+            showConfirmButton: false,
+            timer: 1500
+          });
+        }
+      } catch (err) {
+        Swal.fire("ขัดข้อง", "ไม่สามารถคัดลอกได้โดยอัตโนมัติ กรุณาลากคลุมและคัดลอกเอง", "warning");
+      }
+    }
+
+    function saveGoogleSheetsConfig() {
+      const urlInput = document.getElementById("input-apps-script-url");
+      const url = urlInput ? urlInput.value.trim() : "";
+      
+      if (!url) {
+        Swal.fire("ข้อความแจ้งเตือน", "กรุณากรอก URL ของ Google Apps Script Web App", "warning");
+        return;
+      }
+      
+      if (!validateUrlProtocol(url)) {
+        Swal.fire("ข้อผิดพลาดด้านความปลอดภัย", "กรุณากรอก URL ที่ถูกต้องและใช้โปรโตคอล https://", "error");
+        return;
+      }
+      
+      try {
+        localStorage.setItem(STORAGE_KEYS.googleSheetsConfig, url);
+        PLAN_CONFIG.appsScriptEndpoint = url;
+        PLAN_CONFIG.enableOnlineSubmission = true;
+        
+        updateSheetsConnectionUI(url);
+        
+        Swal.fire({
+          title: "บันทึกการตั้งค่าสำเร็จ!",
+          text: "เปิดการบันทึกออนไลน์เข้า Google Sheets เรียบร้อยแล้ว แนะนำให้คลิกปุ่ม 'ทดสอบการเชื่อมต่อ' เพื่อดูว่าระบบสื่อสารสำเร็จหรือไม่",
+          icon: "success",
+          confirmButtonColor: "#0d9488"
+        });
+      } catch (e) {
+        console.error("Save sheets config error:", e);
+        Swal.fire("ขัดข้อง", "ไม่สามารถเซฟการตั้งค่าลงเบราว์เซอร์ได้", "error");
+      }
+    }
+
+    function disableGoogleSheetsConfig() {
+      Swal.fire({
+        title: "ปิดใช้งานระบบบันทึกออนไลน์?",
+        text: "คุณครูต้องการยกเลิกการบันทึกออนไลน์ใช่หรือไม่? (การบันทึกแบบร่างลงเครื่องยังทำงานได้ปกติ)",
+        icon: "warning",
+        showCancelButton: true,
+        confirmButtonColor: "#d33",
+        cancelButtonColor: "#3085d6",
+        confirmButtonText: "ปิดใช้งานออนไลน์",
+        cancelButtonText: "ยกเลิก"
+      }).then((result) => {
+        if (result.isConfirmed) {
+          try {
+            localStorage.removeItem(STORAGE_KEYS.googleSheetsConfig);
+            PLAN_CONFIG.appsScriptEndpoint = "";
+            PLAN_CONFIG.enableOnlineSubmission = false;
+            
+            const urlInput = document.getElementById("input-apps-script-url");
+            if (urlInput) urlInput.value = "";
+            
+            updateSheetsConnectionUI("");
+            
+            Swal.fire("ปิดใช้งานแล้ว", "ระบบปรับเป็นบันทึกแบบร่างลงเครื่องเท่านั้นเรียบร้อย", "success");
+          } catch (e) {
+            console.error("Disable sheets config error:", e);
+          }
+        }
+      });
+    }
+
+    function updateSheetsConnectionUI(url) {
+      const statusBox = document.getElementById("sheets-connection-status");
+      const testBtn = document.getElementById("btn-test-connection");
+      const disableBtn = document.getElementById("btn-disable-online");
+      
+      if (url) {
+        testBtn.disabled = false;
+        testBtn.className = "bg-teal-600 hover:bg-teal-700 text-white text-xs font-bold py-2.5 px-4 rounded-lg shadow-sm transition flex items-center gap-1.5 cursor-pointer font-prompt";
+        disableBtn.style.display = "inline-flex";
+        
+        statusBox.className = "p-3.5 bg-emerald-50 text-emerald-800 border border-emerald-200 rounded-lg text-xs flex items-start gap-2.5";
+        statusBox.innerHTML = `
+          <i class="fa-solid fa-circle-check text-emerald-600 mt-0.5"></i>
+          <div>
+            <p class="font-bold">สถานะระบบ: เปิดใช้งานการส่งข้อมูลออนไลน์แล้ว</p>
+            <p class="mt-0.5 opacity-90">ระบบพร้อมส่งข้อมูลไปยัง Google Sheets ผ่าน Apps Script ที่ตั้งค่าไว้</p>
+            <p class="mt-1 font-mono text-[10px] break-all text-gray-500 bg-white/50 p-1.5 rounded">${url}</p>
+          </div>
+        `;
+      } else {
+        testBtn.disabled = true;
+        testBtn.className = "bg-gray-300 text-gray-500 text-xs font-bold py-2.5 px-4 rounded-lg transition flex items-center gap-1.5 cursor-not-allowed font-prompt";
+        disableBtn.style.display = "none";
+        
+        statusBox.className = "p-3.5 bg-yellow-50 text-yellow-800 border border-yellow-200 rounded-lg text-xs flex items-start gap-2.5";
+        statusBox.innerHTML = `
+          <i class="fa-solid fa-circle-info text-yellow-600 mt-0.5"></i>
+          <div>
+            <p class="font-bold">สถานะระบบ: ทำงานแบบออฟไลน์ (บันทึกร่างลงเครื่องเท่านั้น)</p>
+            <p class="mt-0.5 opacity-90">กรุณาตั้งค่า URL เว็บแอปเพื่อเปิดใช้งานการบันทึกออนไลน์เข้า Google Sheets</p>
+          </div>
+        `;
+      }
+    }
+
+    function testGoogleSheetsConnection() {
+      const url = PLAN_CONFIG.appsScriptEndpoint;
+      if (!url) return;
+      
+      Swal.fire({
+        title: "กำลังทดสอบเชื่อมต่อไปยัง Apps Script...",
+        text: "รอรับคำตอบจากเซิร์ฟเวอร์ Google",
+        allowOutsideClick: false,
+        didOpen: () => Swal.showLoading()
+      });
+      
+      const payload = {
+        recordType: "PING",
+        version: PLAN_CONFIG.documentVersion,
+        timestamp: new Date().toISOString()
+      };
+      
+      fetch(url, {
+        method: "POST",
+        mode: "cors",
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify(payload)
+      })
+      .then(res => {
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        return res.json();
+      })
+      .then(data => {
+        if (data && data.status === "success") {
+          Swal.fire({
+            title: "เชื่อมต่อสำเร็จ!",
+            text: "ระบบสามารถติดต่อกับ Google Apps Script ได้เรียบร้อย การบันทึกออนไลน์พร้อมใช้งานเต็มรูปแบบ",
+            icon: "success",
+            confirmButtonColor: "#10B981"
+          });
+        } else {
+          throw new Error(data ? data.message : "การติดต่อ Apps Script ส่งผลลัพธ์ไม่ตรงเกณฑ์");
+        }
+      })
+      .catch(err => {
+        console.error("Test connection error:", err);
+        Swal.fire({
+          title: "เชื่อมต่อไม่สำเร็จ",
+          html: "<div class='text-left text-xs space-y-2'><p class='font-bold text-red-600'>อาจเกิดจากสาเหตุดังต่อไปนี้:</p><ul class='list-disc pl-4 space-y-1'><li>เลือกประเภทตอนทำให้ใช้งานได้ไม่ถูกต้อง (ต้องเป็น Web App)</li><li>ตั้งค่าผู้มีสิทธิ์เข้าถึงไม่ถูกต้อง (ต้องเป็น 'ทุกคน' หรือ 'Anyone')</li><li>ยังไม่ได้กดยอมรับสิทธิ์อนุญาตความปลอดภัยของบัญชี Google</li><li>คัดลอก URL ของเว็บแอปมาไม่ครบถ้วน</li></ul></div>",
+          icon: "error",
+          confirmButtonColor: "#d33"
+        });
+      });
+    }
+
+    /* ==========================================
+       STUDENT PRESENTATION MODE OVERLAY
+       ========================================== */
+    function togglePresentationMode(active) {
+      STATE.presentationActive = active;
+      const overlay = document.getElementById("presentation-overlay");
+
+      if (active) {
+        overlay.classList.remove("hidden");
+        document.body.style.overflow = "hidden";
+        STATE.presActiveSlide = 0;
+        loadPresentationSlide(0);
+      } else {
+        overlay.classList.add("hidden");
+        document.body.style.overflow = "";
+        clearInterval(STATE.timerInterval);
+        STATE.timerRunning = false;
+      }
+    }
+
+    function changePresSlide(direction) {
+      const next = STATE.presActiveSlide + direction;
+      if (next >= 0 && next < STATE.phasesData.length) {
+        STATE.presActiveSlide = next;
+        loadPresentationSlide(next);
+      }
+    }
+
+    function loadPresentationSlide(idx) {
+      const phase = STATE.phasesData[idx];
+      const duration = getPhaseTimeAllocated(phase.num, STATE.activeTimelineDuration);
+
+      document.getElementById("pres-slide-title-text").textContent = phase.nameTh;
+      document.getElementById("pres-slide-time-badge").textContent = `${duration} นาที`;
+
+      let slideHtml = "";
+      switch (phase.num) {
+        case 1:
+          slideHtml = `
+            <div class="space-y-4">
+              <h4 class="font-bold text-yellow-400 text-lg md:text-xl font-prompt"><i class="fa-solid fa-users-viewfinder mr-2"></i>ทักทายและสร้างข้อตกลงร่วมกัน</h4>
+              <p>ยินดีต้อนรับนักเรียนชั้น ม.1 เข้าสู่คาบแนะแนวสำรวจโลกอาชีพ ในคาบกิจกรรมนี้ไม่มีการประเมินถูกหรือผิด ทุกข้อคิดเห็นและจินตนาการทางอาชีพล้วนมีคุณค่า</p>
+              <p class="font-bold text-yellow-500 mt-4">ทบทวนในใจ: ตอนนี้คุณมีความคิดเห็นอย่างไรเกี่ยวกับเป้าหมายอาชีพในอนาคต?</p>
+              <div class="grid grid-cols-2 gap-3 text-sm pt-2">
+                <div class="bg-slate-800 p-3 rounded-lg border border-slate-700 text-yellow-300">🌟 เริ่มมีไอเดียอาชีพที่สนใจแล้ว</div>
+                <div class="bg-slate-800 p-3 rounded-lg border border-slate-700 text-cyan-300">🗺️ สนใจทักษะหลายอย่าง เลือกไม่ถูก</div>
+                <div class="bg-slate-800 p-3 rounded-lg border border-slate-700 text-amber-300">🔍 ยังไม่มีไอเดีย แต่อยากค้นพบ</div>
+                <div class="bg-slate-800 p-3 rounded-lg border border-slate-700 text-red-300">👥 สนใจอาชีพทางเลือกท้องถิ่น</div>
+              </div>
+            </div>
+          `;
+          break;
+        case 2:
+          slideHtml = `
+            <div class="space-y-4">
+              <h4 class="font-bold text-yellow-400 text-lg md:text-xl font-prompt"><i class="fa-solid fa-file-pen mr-2"></i>กิจกรรมทบทวนเข็มทิศทักษะ 3-2-1</h4>
+              <p>ให้นักเรียนบันทึกข้อมูลทบทวนความถนัดและกิจกรรมที่ชอบลงใบงานเข็มทิศโลกอาชีพ ม.1:</p>
+              <ul class="space-y-3 pt-2 text-sm md:text-base">
+                <li><strong class="text-yellow-400">เขียน 3 งานอดิเรก/กิจกรรม</strong> ที่ทำแล้วมีความสุขหรือใช้เวลาด้วยมากที่สุดประจำสัปดาห์</li>
+                <li><strong class="text-yellow-400">เขียน 2 ทักษะความเก่ง</strong> ที่คิดว่าทำได้ดีที่สุด (เช่น สื่อสาร, ช่างคิด, ทำงานร่วมมือ, สร้างสรรค์)</li>
+                <li><strong class="text-yellow-400">เขียน 1 กลุ่มอาชีพ</strong> ที่เพิ่งเคยรู้จักหรือได้ยินชื่อแล้วเกิดความรู้สึกสนใจ</li>
+              </ul>
+            </div>
+          `;
+          break;
+        case 3:
+          slideHtml = `
+            <div class="space-y-4">
+              <h4 class="font-bold text-yellow-400 text-lg md:text-xl font-prompt"><i class="fa-solid fa-comments mr-2"></i>แลกเปลี่ยนความคิดกลุ่มย่อย</h4>
+              <p>จับคู่หรือรวมกลุ่ม 4-5 คน อภิปรายทัศนะเรื่องอาชีพรอบตัวด้วยท่าทีสร้างสรรค์:</p>
+              <ul class="space-y-3 pt-2 list-disc pl-5 text-sm">
+                <li>กิจกรรมในชีวิตประจำวันที่เราชอบจากใบงาน 3-2-1 นำไปเชื่อมโยงกับทักษะที่ใช้ทำงานได้อย่างไรบ้าง?</li>
+                <li>ทำไมการทำอาชีพสุจริตทุกรูปแบบจึงมีความสำคัญและมีเกียรติในสังคมเท่าเทียมกัน?</li>
+                <li>มีทักษะอะไรบ้างที่เราเพิ่งค้นพบจากกลุ่มความถนัดของเพื่อน?</li>
+              </ul>
+            </div>
+          `;
+          break;
+        case 4:
+          slideHtml = `
+            <div class="space-y-4">
+              <h4 class="font-bold text-yellow-400 text-lg md:text-xl font-prompt"><i class="fa-solid fa-graduation-cap mr-2"></i>ทำความเข้าใจกลุ่มทักษะและการวางแผน ม.1</h4>
+              <p>ฟังแนวทางการแนะแนวด้านอาชีพจากครูรินดาเกี่ยวกับกลุ่มทักษะและโอกาสทางการศึกษาต่อ:</p>
+              <p class="font-bold text-yellow-500">ทางเลือกวิชาการและทักษะ ม.1:</p>
+              <ul class="space-y-2 text-xs md:text-sm pl-4 list-disc text-slate-300">
+                <li>กลุ่มสายสามัญ (การเรียนต่อวิทย์-คณิต, ศิลป์) เพื่อวางแผนการฝึกทักษะเฉพาะด้าน</li>
+                <li>กลุ่มสายอาชีพ/เทคนิคเฉพาะทาง (วิชาช่างเทคโนโลยี, พาณิชยการ, เกษตรกรรม, การท่องเที่ยวและอาหาร)</li>
+                <li>ทักษะข้ามสายงาน เช่น ทักษะดิจิทัลเบื้องต้น ทักษะภาษา และทักษะการทำงานร่วมกับผู้ใหญ่</li>
+              </ul>
+            </div>
+          `;
+          break;
+        case 5:
+          slideHtml = `
+            <div class="space-y-4">
+              <h4 class="font-bold text-yellow-400 text-lg md:text-xl font-prompt"><i class="fa-solid fa-mobile-screen-button mr-2"></i>สำรวจความถนัดผ่าน HONGSON MyFuture</h4>
+              <p>โปรดเปิดหน้าเว็บแอปประเมินความสนใจจิตวิทยาแนะแนวอนาคตในแท็บเล็ตหรือสมาร์ทโฟนของท่าน:</p>
+              
+              <div class="bg-slate-900 border border-yellow-400/40 p-5 rounded-2xl shadow-xl mt-4">
+                <p class="font-bold text-sm text-yellow-400 mb-3"><i class="fa-solid fa-rocket mr-1.5 animate-bounce"></i>ลิงก์เข้าระบบดิจิทัลสืบค้นหลัก:</p>
+                ${PLAN_CONFIG.studentSelfDiscoveryUrl ? `
+                  <a href="${PLAN_CONFIG.studentSelfDiscoveryUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex bg-yellow-400 hover:bg-yellow-500 text-slate-900 font-bold px-6 py-3 rounded-xl transition text-sm shadow-md">
+                    <i class="fa-solid fa-rocket mr-2"></i> เปิดนวัตกรรม HONGSON MyFuture
+                  </a>
+                ` : `
+                  <div class="bg-red-500/20 text-red-200 border border-red-500 text-xs p-3 rounded-lg">
+                    ⚠️ ครูรินดายังไม่ได้กำหนดลิงก์เข้าสู่หน้าทดสอบในระบบ PLAN_CONFIG
+                  </div>
+                `}
+                <p class="text-[11px] text-slate-400 mt-4 leading-normal">
+                  * ก้าวแรกต่อยอด: เขียนบันทึก 1 ข้อสิ่งที่จะลองไปลงมือทำ และ 1 บุคคลผู้ใหญ่ในครอบครัวหรือโรงเรียนที่จะไปรับคำแนะนำ
+                </p>
+              </div>
+            </div>
+          `;
+          break;
+      }
+
+      document.getElementById("pres-slide-body-content").innerHTML = slideHtml;
+
+      document.getElementById("btn-pres-prev").disabled = (idx === 0);
+      document.getElementById("btn-pres-next").disabled = (idx === STATE.phasesData.length - 1);
+
+      clearInterval(STATE.timerInterval);
+      STATE.timerSecondsLeft = duration * 60;
+      STATE.timerRunning = false;
+      document.getElementById("btn-timer-play").textContent = "เริ่มเวลา";
+      document.getElementById("btn-timer-play").className = "bg-teal-600 hover:bg-teal-700 text-white font-bold py-2 px-4 rounded-lg text-xs transition";
+      updateTimerDisplay();
+    }
+
+    /* ==========================================
+       PRESENTATION TIMER
+       ========================================== */
+    function updateTimerDisplay() {
+      const mins = Math.floor(STATE.timerSecondsLeft / 60);
+      const secs = STATE.timerSecondsLeft % 60;
+      const minsStr = mins.toString().padStart(2, '0');
+      const secsStr = secs.toString().padStart(2, '0');
+      document.getElementById("pres-timer-time").textContent = `${minsStr}:${secsStr}`;
+    }
+
+    function toggleTimer() {
+      const playBtn = document.getElementById("btn-timer-play");
+      if (STATE.timerRunning) {
+        clearInterval(STATE.timerInterval);
+        STATE.timerRunning = false;
+        playBtn.textContent = "เริ่มเวลา";
+        playBtn.className = "bg-teal-600 hover:bg-teal-700 text-white font-bold py-2 px-4 rounded-lg text-xs transition";
+      } else {
+        STATE.timerRunning = true;
+        playBtn.textContent = "หยุดเวลา";
+        playBtn.className = "bg-red-600 hover:bg-red-700 text-white font-bold py-2 px-4 rounded-lg text-xs transition";
+
+        STATE.timerInterval = setInterval(() => {
+          if (STATE.timerSecondsLeft > 0) {
+            STATE.timerSecondsLeft--;
+            updateTimerDisplay();
+          } else {
+            clearInterval(STATE.timerInterval);
+            STATE.timerRunning = false;
+            playBtn.textContent = "หมดเวลา";
+            playBtn.className = "bg-slate-700 text-gray-400 font-bold py-2 px-4 rounded-lg text-xs cursor-not-allowed";
+            Swal.fire({
+              title: "หมดเวลาจัดกิจกรรม",
+              text: "ครบเวลาสำหรับขั้นตอนการสอนในช่วงกิจกรรมนี้แล้ว ชวนเด็กสะท้อนคำถามปิดท้ายและสลับช่วงต่อไป",
+              icon: "info",
+              confirmButtonColor: "#3085d6"
+            });
+          }
+        }, 1000);
+      }
+    }
+
+    function resetTimer() {
+      clearInterval(STATE.timerInterval);
+      STATE.timerRunning = false;
+      const phase = STATE.phasesData[STATE.presActiveSlide];
+      const duration = getPhaseTimeAllocated(phase.num, STATE.activeTimelineDuration);
+      STATE.timerSecondsLeft = duration * 60;
+      const playBtn = document.getElementById("btn-timer-play");
+      playBtn.textContent = "เริ่มเวลา";
+      playBtn.className = "bg-teal-600 hover:bg-teal-700 text-white font-bold py-2 px-4 rounded-lg text-xs transition";
+      updateTimerDisplay();
+    }
+
+    function addTimerSeconds(seconds) {
+      STATE.timerSecondsLeft += seconds;
+      updateTimerDisplay();
+    }
+
+    function skipTimerPhase() {
+      if (STATE.presActiveSlide < STATE.phasesData.length - 1) {
+        changePresSlide(1);
+      } else {
+        Swal.fire("ขั้นตอนสุดท้าย", "นี่คือกิจกรรมเฟสค้นหาทักษะและโลกอาชีพช่วงที่ 5 แล้ว", "info");
+      }
+    }
+
+    // Connect presentation overlay triggers
+    document.getElementById("btn-presentation").addEventListener("click", () => {
+      togglePresentationMode(true);
+    });
+
+    document.getElementById("btn-print").addEventListener("click", () => {
+      window.print();
+    });
+
+    /* ==========================================
+       BUILT-IN DEVELOPMENT DIAGNOSTIC SELF-TESTS
+       ========================================== */
+    function runSelfTests() {
+      console.log("=== เริ่มดำเนินการทดสอบระบบจำลอง (Self-Tests) ===");
+      let fails = 0;
+      const assertTest = (title, condition) => {
+        if (condition) {
+          console.log(`%c[PASS] ${title}`, "color: #10B981; font-weight: bold;");
+        } else {
+          console.error(`[FAIL] ${title}`);
+          fails++;
+        }
+      };
+
+      try {
+        assertTest("1. ช่วงการสอนมีครบจำนวน 5 เฟส", STATE.phasesData.length === 5);
+        assertTest("2. เฟสที่ 5 เชื่อมโยงแอป HONGSON MyFuture", STATE.phasesData[4].name.includes("HONGSON MyFuture") || STATE.phasesData[4].name.includes("MyFuture"));
+
+        let sum60 = 0;
+        for (let i = 1; i <= 5; i++) sum60 += getPhaseTimeAllocated(i, 60);
+        assertTest("3. การคิดสัดส่วนนาทีของแผน 60 นาทีสะสมตรง 60", sum60 === 60);
+
+        const mainEl = document.getElementById("main-content");
+        assertTest("4. โครงสร้าง Landmark สาระในหน้าต่างเอกสารพร้อม", mainEl !== null);
+        assertTest("5. ตรวจสอบปฏิเสธ URL รูปแบบ javascript: ไม่ปลอดภัย", validateUrlProtocol("javascript:void(0)") === false);
+        assertTest("6. อนุญาตการส่งโปรโตคอลความปลอดภัย https:// ทั่วไป", validateUrlProtocol("https://coolnut.com") === true);
+
+        const tempUrl = PLAN_CONFIG.studentSelfDiscoveryUrl;
+        PLAN_CONFIG.studentSelfDiscoveryUrl = "";
+        loadConfigToUI();
+        assertTest("7. ปุ่มวิเคราะห์จะถูกปิดทันทีในหน้าจอปกติเมื่อลิงก์ขาดหาย", document.getElementById("btn-launch-primary").disabled === true);
+        PLAN_CONFIG.studentSelfDiscoveryUrl = tempUrl;
+        loadConfigToUI();
+
+        PLAN_CONFIG.educationStage = "lower";
+        applyEducationStageAdaptation();
+        assertTest("8. เนื้อหาปรับตัวแนะแนวสำหรับขั้น ม.ต้น สำเร็จ", document.getElementById("stage-outcomes-content").textContent.includes("ม.ต้น") || document.getElementById("stage-outcomes-content").textContent.includes("สายสามัญ"));
+
+        PLAN_CONFIG.educationStage = "upper";
+        applyEducationStageAdaptation();
+        // Just verify outcomes content layout changes
+        assertTest("9. เนื้อหาปรับตัวผลลัพธ์คาดหวังแนะแนวสำเร็จ", document.getElementById("stage-outcomes-content").textContent.includes("ด้านการศึกษา") || document.getElementById("stage-outcomes-content").textContent.includes("ด้านอาชีพ"));
+
+        PLAN_CONFIG.educationStage = "lower";
+        applyEducationStageAdaptation();
+
+        localStorage.setItem(STORAGE_KEYS.checklist, JSON.stringify({ "item-confirm-offline": true }));
+        renderChecklist();
+        assertTest("10. กู้คืนและตั้งค่าความพร้อมประวัติครู (Checklist) ทำได้", document.getElementById("item-confirm-offline").checked === true);
+        localStorage.removeItem(STORAGE_KEYS.checklist);
+
+        localStorage.setItem(STORAGE_KEYS.postTeaching, JSON.stringify({ "ref-class": "ม.1/2" }));
+        restoreSavedDrafts();
+        assertTest("11. กู้คืนฟอร์มสะท้อนคิดครูผู้สอนประวัติร่างสำเร็จ", document.getElementById("ref-class").value === "ม.1/2");
+        localStorage.removeItem(STORAGE_KEYS.postTeaching);
+
+        localStorage.setItem(STORAGE_KEYS.supervision, JSON.stringify({ "sup-observer": "ศน.อานนท์" }));
+        restoreSavedDrafts();
+        assertTest("12. กู้คืนข้อมูลประวัติผู้นิเทศสังเกตการณ์สำเร็จ", document.getElementById("sup-observer").value === "ศน.อานนท์");
+        localStorage.removeItem(STORAGE_KEYS.supervision);
+
+        localStorage.setItem(STORAGE_KEYS.postTeaching, "corrupted_bad_json_payload");
+        let safeRecover = true;
+        try { restoreSavedDrafts(); } catch (e) { safeRecover = false; }
+        assertTest("13. ระบบป้องกันการล่มตัวจากการมีแคชบราวเซอร์เสียหาย", safeRecover === true);
+        localStorage.removeItem(STORAGE_KEYS.postTeaching);
+
+        assertTest("14. ปุ่มสั่งปริ้นใบ A4 ปรากฏอยู่ในหน้าต่างระบบ", document.getElementById("btn-print") !== null);
+
+        togglePresentationMode(true);
+        assertTest("15. เปิดการจำลองโหมดนักเรียนขึ้นจอสไลด์นำเสนอสำเร็จ", document.getElementById("presentation-overlay").classList.contains("hidden") === false);
+        togglePresentationMode(false);
+
+        assertTest("16. ตัวควบคุมแผงนาฬิกาจับเวลาแนะแนวปรากฏครบ", document.getElementById("pres-timer-time") !== null);
+
+        const leakPayload = {
+          recordType: "TEST",
+          version: "1.0",
+          timestamp: new Date().toISOString(),
+          riasecScore: [5, 4, 3, 2, 1, 0]
+        };
+        // พิมพ์ log การทดสอบด้วยระบบ silent เป็น true เพื่อป้องกันการพ่น console.error สีแดงในขั้นตอน unit test
+        assertTest("17. บล็อกและคัดกรองความปลอดภัยกรณีมีประวัติคะแนน RIASEC เด็กติดไปในข้อมูลส่งออนไลน์", validateSubmissionPayload(leakPayload, "TEST", true) === false);
+        assertTest("18. การส่งผลนิเทศออนไลน์ปิดการส่งออกข้อมูลโดยอัตโนมัติเป็นค่าเริ่มต้น", PLAN_CONFIG.enableOnlineSubmission === false);
+        assertTest("19. แบบประเมินผลบันทึกครูมีช่องและปุ่มระบุสถานะรายงาน", document.getElementById("ref-status") !== null && document.getElementById("sup-status") !== null);
+
+        const allIds = Array.from(document.querySelectorAll('[id]')).map(el => el.id);
+        const uniqueIds = new Set(allIds);
+        assertTest("20. ตรวจสอบความถูกต้องไม่มีค่า ID ซ้ำกันในโค้ดหลักหน้าเว็บ", allIds.length === uniqueIds.size);
+
+        if (fails === 0) {
+          console.log("%c=======================================================", "color: #10B981; font-weight: bold;");
+          console.log("%c✓ ผ่านเกณฑ์การประเมินจำลองการทดสอบ 100% (20/20 PASS)!", "color: #10B981; font-weight: bold; font-size: 1.1rem;");
+          console.log("%c=======================================================", "color: #10B981; font-weight: bold;");
+        } else {
+          console.error(`การทดสอบพบบกพร่องจำนวน ${fails} ข้อการทดสอบ`);
+        }
+      } catch (e) {
+        console.error("การประเมินระบบจำลองทดสอบขัดข้องเชิงระบบ: ", e);
+      }
+    }
+  </script>
+</body>
+
+</html>
